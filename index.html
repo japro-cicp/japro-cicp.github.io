@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>JAPRO – Juízo de Admissibilidade Processual</title>
+<title>JAPRO: Juízo de Admissibilidade Processual</title>
 <meta name="description" content="Ferramenta de apoio da Corregedoria-Geral da PMMT: relatório sintético e despacho fundamentado, com cada informação vinculada à página dos autos.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:site_name" content="JAPRO · Corregedoria-Geral PMMT">
-<meta property="og:title" content="JAPRO – Juízo de Admissibilidade Processual">
+<meta property="og:site_name" content="JAPRO, Corregedoria-Geral da PMMT">
+<meta property="og:title" content="JAPRO: Juízo de Admissibilidade Processual">
 <meta property="og:description" content="Ferramenta de apoio da Corregedoria-Geral da PMMT: relatório sintético e despacho fundamentado, com cada informação vinculada à página dos autos.">
 <meta property="og:image" content="https://japro-cicp.github.io/og-japro.jpg">
 <meta property="og:image:width" content="1200">
@@ -16,134 +16,81 @@
 <meta property="og:url" content="https://japro-cicp.github.io/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="referrer" content="no-referrer">
-<link rel="icon" href="brasao.png">
+<link rel="icon" href="brasao-pmmt.png">
 <style>
-:root{--navy:#0e1838;--navy2:#14214f;--navy3:#1c2f75;--gold:#d9b44a;--gold2:#e6c25a;--ink:#1d2433;--mut:#5b6478;--line:#e1e5f0;--bg:#f3f5fa;--card:#fff;--soft:#f8f9fc;--wa:#1faa59}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,"Segoe UI",Roboto,Arial,sans-serif}
-a{color:var(--navy3)}
-.hero{position:relative;overflow:hidden;background:#070d22 radial-gradient(ellipse 80% 90% at 50% 0%,#1b2b66 0%,rgba(11,20,48,0) 70%);color:#fff;text-align:center;padding:44px 16px 92px;border-bottom:3px solid var(--gold)}
-.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.02) 0 2px,transparent 2px 14px);pointer-events:none}
-.hero>*{position:relative}
-.hero img{width:96px;height:96px;border-radius:50%;box-shadow:0 0 0 2px rgba(217,180,74,.6),0 0 40px rgba(217,180,74,.25)}
-.hero .k{margin-top:14px;font:600 11.5px/1.4 Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
-.hero h1{margin:6px 0 4px;font:700 44px/1.05 Georgia,"Times New Roman",serif;letter-spacing:.14em;color:var(--gold2)}
-.hero .s{font:15px/1.4 Georgia,serif;letter-spacing:.06em;color:#c3cbe6}
-main{max-width:820px;margin:-64px auto 0;padding:0 16px 40px;position:relative}
-.card{background:var(--card);border-radius:14px;box-shadow:0 10px 30px rgba(14,24,56,.10),0 0 0 1px var(--line);padding:26px;margin:0 0 18px}
-.tag{display:inline-flex;align-items:center;gap:7px;font:700 11px/1 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--navy3);background:#eef1fa;border:1px solid #d5dbef;border-radius:99px;padding:6px 11px}
-.tag svg{width:13px;height:13px}
-h2{font:700 22px/1.25 Georgia,serif;color:var(--navy2);margin:12px 0 8px}
-h3{font:700 17px/1.3 -apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);margin:0 0 4px}
-p{margin:6px 0}
-.mut{color:var(--mut);font-size:14.5px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 24px;border-radius:10px;border:0;background:var(--navy3);color:#fff;font:700 15px/1.2 Arial,sans-serif;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:transform .12s,box-shadow .12s,background .12s}
-.btn:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(28,47,117,.25)}
-.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.btn svg{width:20px;height:20px;flex:0 0 auto}
-.btn.big{min-height:56px;padding:14px 30px;font-size:16px}
-.btn.out{background:#fff;color:var(--navy3);box-shadow:inset 0 0 0 2px var(--navy3)}
-.btn.out:hover{background:#eef1fa}
-.btn.gold{background:var(--gold);color:#14214f}
-.btn.gold:hover{background:var(--gold2);box-shadow:0 6px 16px rgba(217,180,74,.35)}
-.aviso{display:flex;gap:12px;background:#fff8e6;border:1px solid #ecd28a;border-radius:10px;padding:14px 16px;margin-top:18px;color:#4d3a0c;font-size:15px}
-.aviso svg{flex:0 0 22px;height:22px;color:#b98a12;margin-top:2px}
-.aviso b{color:#6b4e00}
-ol.passos{list-style:none;margin:16px 0 0;padding:0;counter-reset:p}
-ol.passos>li{position:relative;padding:22px 0 22px 62px;border-top:1px solid var(--line)}
-ol.passos>li:first-child{border-top:0;padding-top:8px}
-ol.passos>li:before{counter-increment:p;content:counter(p);position:absolute;left:0;top:18px;width:42px;height:42px;border-radius:50%;background:var(--navy3);color:#fff;font:700 18px/42px Arial,sans-serif;text-align:center;box-shadow:0 0 0 4px #eef1fa}
-ol.passos>li:first-child:before{top:4px}
-.shot{position:relative;display:inline-block;max-width:100%;margin:12px 0 4px;border-radius:12px;overflow:hidden;box-shadow:0 4px 18px rgba(14,24,56,.12),0 0 0 1px var(--line);background:#fff}
-.shot img{display:block;max-width:100%;height:auto}
-.shot .mk{position:absolute;border:3px solid #e53935;border-radius:12px;box-shadow:0 0 0 4px rgba(229,57,53,.18)}
-.shot .mk.c{border-radius:50%}
-.shot .lb{position:absolute;transform:translateY(-50%);background:#e53935;color:#fff;font:700 12.5px/1 Arial,sans-serif;letter-spacing:.03em;padding:6px 9px;border-radius:6px;white-space:nowrap;box-shadow:0 2px 6px rgba(0,0,0,.2)}
-.cmd{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:12px 0 0}
-.ok{color:#1e6b3a;font-weight:700;display:none}
-details{margin-top:12px}
-summary{cursor:pointer;color:var(--navy3);font-weight:600}
-pre{white-space:pre-wrap;word-break:break-all;background:var(--navy);color:#e7ecff;border-radius:10px;padding:14px;font:12.5px/1.5 ui-monospace,Menlo,Consolas,monospace;max-height:260px;overflow:auto}
-kbd{background:#eef1f8;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:1px 6px;font:600 13px/1.4 ui-monospace,Menlo,Consolas,monospace}
-ul.lista{margin:8px 0 0;padding-left:20px}
-ul.lista li{margin:6px 0}
-.prob{display:grid;gap:12px;margin-top:12px}
-.prob div{background:var(--soft);border:1px solid var(--line);border-left:4px solid var(--navy3);border-radius:10px;padding:12px 14px;font-size:15px}
-.prob b{color:var(--navy2)}
-.ajuda{background:linear-gradient(180deg,#14214f,#0e1838);color:#fff;border-radius:14px;padding:28px 26px;box-shadow:0 10px 30px rgba(14,24,56,.18);border-top:3px solid var(--gold)}
-.ajuda h2{color:#fff;margin-top:12px}
-.ajuda p{color:#c3cbe6}
-.ajuda .tag{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:var(--gold)}
-.acoes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:18px}
-.acao{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:12px;text-decoration:none;color:#fff;transition:transform .12s,box-shadow .12s}
-.acao:hover{transform:translateY(-2px)}
-.acao:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.acao .ic{flex:0 0 46px;height:46px;border-radius:50%;display:grid;place-items:center}
-.acao .ic svg{width:26px;height:26px}
-.acao b{display:block;font:700 15px/1.3 Arial,sans-serif;letter-spacing:.04em;text-transform:uppercase}
-.acao .d{display:block;font-size:13.5px;line-height:1.4;opacity:.92;margin-top:2px}
-.acao.nb{background:var(--gold);color:#14214f}
-.acao.nb .ic{background:#14214f;color:var(--gold)}
-.acao.nb:hover{box-shadow:0 8px 20px rgba(217,180,74,.35)}
-.acao.wa{background:var(--wa)}
-.acao.wa .ic{background:#fff;color:var(--wa)}
-.acao.wa:hover{box-shadow:0 8px 20px rgba(31,170,89,.35)}
-footer{text-align:center;color:var(--mut);font-size:13px;padding:6px 16px 34px}
-@media (max-width:620px){.hero{padding:34px 16px 84px}.hero h1{font-size:36px}.card,.ajuda{padding:20px 18px}.btn{width:100%}ol.passos>li{padding-left:54px}ol.passos>li:before{width:38px;height:38px;line-height:38px;font-size:16px}.acoes{grid-template-columns:minmax(0,1fr)}.shot .lb{font-size:11px;padding:5px 7px}}
-
-/* padrão JAPRO: todo texto corrido justificado e com hifenização em português */
-body{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
-h1,h2,h3,h4,a,b,strong,button,.btn,nav,label,code,kbd{hyphens:manual;-webkit-hyphens:manual}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#f1f3f4;color:#1b2127;font:16px/1.6 -apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:#24486b}
+a:focus-visible,summary:focus-visible{outline:3px solid #2b5f8f;outline-offset:3px}
+p,li,td,dd{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+header.topo{background:#fff;border-bottom:1px solid #d3d9de}
+.topo .in{max-width:880px;margin:0 auto;padding:18px 20px;display:flex;gap:18px;align-items:center}
+.topo img{height:72px;width:auto;flex:none}
+.topo .org{margin:0;font-size:14px;line-height:1.4;color:#56616b;text-align:left}
+.topo h1{margin:2px 0 0;font-size:24px;line-height:1.25}
+main{max-width:880px;margin:0 auto;padding:28px 20px 48px}
+h2{font-size:21px;line-height:1.3;margin:0 0 10px}
+h3{font-size:17px;line-height:1.35;margin:0 0 4px}
+p{margin:0 0 12px}
+footer{max-width:880px;margin:0 auto;padding:0 20px 36px;font-size:14px;color:#56616b}
+footer p{text-align:left}
+.abrir{background:#fff;border:1px solid #d3d9de;border-radius:4px;padding:26px}
+.btn{display:inline-block;padding:14px 26px;border-radius:4px;background:#24486b;color:#fff;font-weight:700;font-size:17px;line-height:1.3;text-decoration:none}
+.btn:hover{background:#1b3854}
+.abrir .btn{margin:6px 0 16px}
+.nota{margin:0;padding-top:14px;border-top:1px solid #d3d9de;font-size:15px;color:#3b454d}
+section{margin-top:36px}
+ol.pas{margin:0;padding-left:24px}ol.pas li{margin:0 0 8px;padding-left:4px}
+dl.prob{margin:0;border-top:1px solid #d3d9de}
+dl.prob div{display:grid;grid-template-columns:minmax(0,17em) minmax(0,1fr);gap:4px 24px;padding:14px 0;border-bottom:1px solid #d3d9de}
+dl.prob dt{font-weight:600;text-align:left}dl.prob dd{margin:0}
+.aj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.aj p{font-size:15px;margin:0 0 6px;text-align:left}
+@media (max-width:680px){.topo img{height:58px}.topo h1{font-size:20px}.abrir{padding:20px}.abrir .btn{display:block;text-align:center}dl.prob div,.aj{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
-<header class="hero">
-  <img src="brasao.png" alt="Brasão da Corregedoria-Geral da PMMT">
-  <div class="k">Polícia Militar do Estado de Mato Grosso · Corregedoria-Geral</div>
-  <h1>JAPRO</h1>
-  <div class="s">Juízo de Admissibilidade Processual</div>
-</header>
+<header class="topo"><div class="in">
+  <img src="brasao-pmmt.png" alt="Brasão da Polícia Militar do Estado de Mato Grosso">
+  <div><p class="org">Polícia Militar do Estado de Mato Grosso<br>Corregedoria-Geral</p><h1>JAPRO: Juízo de Admissibilidade Processual</h1></div>
+</div></header>
 <main>
+<div class="abrir">
+  <h2>Abrir o sistema</h2>
+  <p>O JAPRO lê a denúncia ou a notícia de fato, sugere a medida cabível e prepara o relatório e a minuta do despacho. Cada informação indica a página dos autos de onde saiu. A decisão e a assinatura são sempre da autoridade.</p>
+  <a class="btn" href="https://gemini.google.com/share/d/1Rz-jy3Pm4ZCZLZwj1LgnfxoDHy672gqI" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Abrir o JAPRO</a>
+  <p class="nota">Use sempre este botão. Cópias do sistema recebidas por mensagem não têm a conferência de segurança do código.</p>
+</div>
 
-<section class="card" aria-labelledby="t1">
-  <span class="tag"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5" fill="currentColor"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Acesso restrito</span>
-  <h2 id="t1">Acessar o sistema</h2>
-  <p>Clique no botão abaixo e entre com o seu <b>e-mail institucional (@pm.mt.gov.br)</b>. No primeiro acesso em cada navegador, o sistema pede o registro da sua chave com um código de 6 dígitos enviado a esse e-mail.</p>
-  <p style="margin-top:16px"><a class="btn big" href="https://gemini.google.com/share/d/1Rz-jy3Pm4ZCZLZwj1LgnfxoDHy672gqI" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3h7v7"/><path d="M10 14 21 3"/><path d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/></svg>Abrir o JAPRO</a></p>
-  <div class="aviso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 7v6"/><circle cx="12" cy="16.5" r=".6" fill="currentColor"/></svg>
-    <div><b>Não conseguiu abrir pelo botão?</b> Se a tela ficar em branco ou preta, ou aparecer “Algo deu errado”, recarregue a página uma vez. Se continuar sem abrir, fale com o <a href="#t4"><b>Plantão da Corregedoria</b></a>. Use sempre este botão: cópias do sistema recebidas por mensagem ou instaladas de outra forma não têm a conferência de segurança do código.</div>
-  </div>
+<section aria-labelledby="t2">
+  <h2 id="t2">No primeiro acesso</h2>
+  <ol class="pas">
+    <li>Entre com o seu e-mail institucional (@pm.mt.gov.br).</li>
+    <li>O sistema envia um código de 6 dígitos a esse e-mail. Digite o código na tela para registrar a sua chave neste navegador.</li>
+    <li>Carregue o processo e siga as orientações da tela. O <a href="manual.html">manual do usuário</a> explica cada passo.</li>
+  </ol>
 </section>
 
-<section class="card" aria-labelledby="t3">
-  <span class="tag">Solução de problemas</span>
+<section aria-labelledby="t3">
   <h2 id="t3">Se algo não sair como o esperado</h2>
-  <div class="prob">
-    <div><b>Apareceu “Carregando o JAPRO…” e ficou parado.</b> Recarregue a página do Gemini (tecla <kbd>F5</kbd>, ou puxe a tela para baixo no celular).</div>
-    <div><b>Apareceu “O JAPRO está sendo atualizado”.</b> Uma versão nova está chegando. Aguarde alguns minutos e recarregue a página.</div>
-    <div><b>Apareceu “JAPRO não foi carregado por segurança”.</b> O código disponível naquele momento não passou na conferência da assinatura digital e não foi executado. Não use cópias de outra origem: avise o Plantão da Corregedoria.</div>
-  </div>
-  <p class="mut" style="margin-top:14px">Só o botão «Abrir o JAPRO» desta página oficial é suportado.</p>
+  <dl class="prob">
+    <div><dt>A tela ficou em branco ou preta, ou apareceu “Algo deu errado”</dt><dd>Recarregue a página uma vez. Se continuar assim, fale com o Plantão da Corregedoria.</dd></div>
+    <div><dt>Ficou parado em “Carregando o JAPRO…”</dt><dd>Recarregue a página do Gemini: tecla F5 no computador ou, no celular, puxe a tela para baixo.</dd></div>
+    <div><dt>Apareceu “O JAPRO está sendo atualizado”</dt><dd>Uma versão nova está sendo publicada. Aguarde alguns minutos e recarregue a página.</dd></div>
+    <div><dt>Apareceu “JAPRO não foi carregado por segurança”</dt><dd>O código disponível naquele momento não passou na conferência da assinatura digital e não foi executado. Avise o Plantão da Corregedoria.</dd></div>
+  </dl>
 </section>
 
-<section class="ajuda" aria-labelledby="t4">
-  <span class="tag">Precisa de ajuda?</span>
-  <h2 id="t4">Tire suas dúvidas</h2>
-  <p>O Assistente de dúvidas responde 24 horas, a partir do manual oficial do JAPRO. Se a dúvida continuar, fale com o Plantão da Corregedoria-Geral.</p>
-  <div class="acoes">
-    <a class="acao nb" href="https://notebook.google.com/notebook/1b096059-d82c-4543-91c9-320c52bba42f" target="_blank" rel="noopener noreferrer">
-      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1h-8l-5 4v-4H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.6.3-.9.8-.9 1.4v.3"/><circle cx="12" cy="15.6" r=".5" fill="currentColor"/></svg></span>
-      <span><b>Assistente de dúvidas</b><span class="d">Gemini Notebook com o manual completo · abre em nova aba</span></span>
-    </a>
-    <a class="acao wa" href="https://wa.me/5565981700385?text=Ol%C3%A1%2C%20preciso%20de%20orienta%C3%A7%C3%A3o%20sobre%20o%20sistema%20JAPRO." target="_blank" rel="noopener noreferrer">
-      <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></span>
-      <span><b>Plantão da Corregedoria</b><span class="d">WhatsApp (65) 98170-0385</span></span>
-    </a>
+<section aria-labelledby="t4">
+  <h2 id="t4">Ajuda</h2>
+  <div class="aj">
+    <div><h3>Manual do usuário</h3><p>Do primeiro acesso ao documento pronto, com solução de problemas.</p><a href="manual.html">Ler o manual</a></div>
+    <div><h3>Assistente de dúvidas</h3><p>Responde a qualquer hora, com base no manual. Abre com qualquer conta Google.</p><a href="https://notebook.google.com/notebook/1b096059-d82c-4543-91c9-320c52bba42f" target="_blank" rel="noopener noreferrer">Perguntar ao assistente</a></div>
+    <div><h3>Plantão da Corregedoria</h3><p>WhatsApp (65) 98170-0385.</p><a href="https://wa.me/5565981700385?text=Ol%C3%A1%2C%20preciso%20de%20orienta%C3%A7%C3%A3o%20sobre%20o%20sistema%20JAPRO." target="_blank" rel="noopener noreferrer">Falar com o plantão</a></div>
   </div>
 </section>
-
 </main>
-<footer>JAPRO · ferramenta de apoio à decisão da Autoridade de Polícia Judiciária Militar · Corregedoria-Geral da PMMT</footer>
+<footer><p>JAPRO, ferramenta de apoio à decisão da Autoridade de Polícia Judiciária Militar. Corregedoria-Geral da PMMT.</p></footer>
 </body>
 </html>

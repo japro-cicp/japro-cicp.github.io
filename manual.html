@@ -1,12 +1,46 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Manual do Usuário do JAPRO</title>
-<style>body{max-width:860px;margin:0 auto;padding:24px 16px 60px;font:16px/1.6 Georgia,serif;color:#1d2433;background:#fff}h1,h2,h3,h4{color:#14214f;line-height:1.25}h1{border-bottom:3px solid #d9b44a;padding-bottom:8px}h2{margin-top:2em;border-bottom:1px solid #e3e7f1;padding-bottom:4px}table{border-collapse:collapse}td,th{border:1px solid #d5dbef;padding:6px 8px}code{background:#eef1fa;padding:1px 4px;border-radius:4px}
-/* padrão JAPRO: todo texto corrido justificado e com hifenização em português */
-body{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
-h1,h2,h3,h4,a,b,strong,button,.btn,nav,label,code,kbd{hyphens:manual;-webkit-hyphens:manual}
-</style></head><body>
-<h1>Manual Completo do Usuário do JAPRO</h1>
-<p><strong>JAPRO – Juízo de Admissibilidade Processual</strong>
-Ferramenta de apoio da Corregedoria-Geral da Polícia Militar do Estado de Mato Grosso (PMMT), elaborada pela Coordenadoria de Instauração e Controle Processual (CICP).</p>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manual do usuário do JAPRO</title>
+<meta name="description" content="Como acessar, usar e resolver problemas do JAPRO, passo a passo.">
+<link rel="icon" href="brasao-pmmt.png">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#f1f3f4;color:#1b2127;font:16px/1.6 -apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:#24486b}
+a:focus-visible,summary:focus-visible{outline:3px solid #2b5f8f;outline-offset:3px}
+p,li,td,dd{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+header.topo{background:#fff;border-bottom:1px solid #d3d9de}
+.topo .in{max-width:880px;margin:0 auto;padding:18px 20px;display:flex;gap:18px;align-items:center}
+.topo img{height:72px;width:auto;flex:none}
+.topo .org{margin:0;font-size:14px;line-height:1.4;color:#56616b;text-align:left}
+.topo h1{margin:2px 0 0;font-size:24px;line-height:1.25}
+main{max-width:880px;margin:0 auto;padding:28px 20px 48px}
+h2{font-size:21px;line-height:1.3;margin:0 0 10px}
+h3{font-size:17px;line-height:1.35;margin:0 0 4px}
+p{margin:0 0 12px}
+footer{max-width:880px;margin:0 auto;padding:0 20px 36px;font-size:14px;color:#56616b}
+footer p{text-align:left}
+main{background:#fff;border:1px solid #d3d9de;border-top:0;max-width:880px;padding:32px 40px 56px}
+main{overflow-wrap:anywhere}main h2{font-size:23px;margin:52px 0 12px;padding-top:20px;border-top:1px solid #d3d9de}main h3{font-size:18.5px;margin:30px 0 8px}main h4{font-size:16.5px;margin:22px 0 6px}
+main ul,main ol{margin:0 0 14px;padding-left:26px}main li{margin:0 0 7px}
+.sum{margin:24px 0 0}.sum h2{border:0;padding:0;margin:0 0 8px;font-size:18.5px}.sum ol{columns:2;column-gap:36px}.sum li{text-align:left;break-inside:avoid}
+.tb{overflow-x:auto;margin:0 0 16px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #d3d9de;padding:8px 10px;vertical-align:top;text-align:left}th{background:#f7f8f9}
+code{background:#f1f3f4;padding:1px 5px;border-radius:3px;font-size:.92em}blockquote{margin:0 0 14px;padding:12px 16px;background:#f7f8f9;border:1px solid #d3d9de;border-radius:4px}
+@media (max-width:680px){.topo img{height:58px}.topo h1{font-size:20px}main{padding:22px 18px 40px;border-left:0;border-right:0}.sum ol{columns:1}}
+@media print{body{background:#fff}main{border:0;padding:0}.sum a{color:inherit;text-decoration:none}}
+</style>
+</head>
+<body>
+<header class="topo"><div class="in">
+  <img src="brasao-pmmt.png" alt="Brasão da Polícia Militar do Estado de Mato Grosso">
+  <div><p class="org"><a href="./">JAPRO: Juízo de Admissibilidade Processual</a></p><h1>Manual do usuário</h1></div>
+</div></header>
+<main>
+<p>O JAPRO (Juízo de Admissibilidade Processual) é uma ferramenta de apoio da Corregedoria-Geral da Polícia Militar do Estado de Mato Grosso (PMMT), elaborada pela Coordenadoria de Instauração e Controle Processual (CICP).</p>
 <p>Este manual explica, passo a passo e em linguagem simples, como acessar, usar e resolver problemas do JAPRO. Ele foi escrito para quem nunca usou a ferramenta. Cada sigla aparece por extenso na primeira vez em que é usada, e o Glossário (capítulo 13) explica os termos jurídicos e técnicos.</p>
 <p>Se você tiver pressa, vá direto ao capítulo que interessa:</p>
 <ul>
@@ -14,8 +48,9 @@ Ferramenta de apoio da Corregedoria-Geral da Polícia Militar do Estado de Mato 
 <li>Já tem o resultado na tela? Leia o capítulo 6.</li>
 <li>Algo deu errado? Vá ao capítulo 11 (Solução de problemas) e ao capítulo 12 (Perguntas frequentes).</li>
 </ul>
-<hr />
-<h2>1. O que é o JAPRO e para que serve</h2>
+
+<nav class="sum" aria-label="Capítulos"><h2>Capítulos</h2><ol><li><a href="#c1">O que é o JAPRO e para que serve</a></li><li><a href="#c2">Como acessar o JAPRO</a></li><li><a href="#c3">Primeiro acesso: o registro da chave pelo e-mail institucional</a></li><li><a href="#c4">Conhecendo a tela</a></li><li><a href="#c5">Fazendo uma análise passo a passo</a></li><li><a href="#c6">Entendendo o resultado</a></li><li><a href="#c7">Apensamento e forçar apensamento</a></li><li><a href="#c8">Alertas de integridade do arquivo recebido e o Comunicado de alerta</a></li><li><a href="#c9">Cadeia de custódia e conferência de autenticidade dos documentos</a></li><li><a href="#c10">Privacidade, sigilo e encerramento de sessão</a></li><li><a href="#c11">Solução de problemas</a></li><li><a href="#c12">Perguntas frequentes</a></li><li><a href="#c13">Glossário</a></li><li><a href="#c14">Onde obter ajuda</a></li></ol></nav>
+<h2 id="c1">1. O que é o JAPRO e para que serve</h2>
 <h3>1.1. Em uma frase</h3>
 <p>O JAPRO é uma ferramenta que lê o processo (a denúncia ou a notícia de fato que envolve policial militar), aplica a Matriz de Admissibilidade, sugere a medida cabível e prepara, para a sua conferência, um relatório e a minuta do despacho, com cada informação ligada à página dos autos de onde ela saiu.</p>
 <h3>1.2. O que é juízo de admissibilidade</h3>
@@ -57,8 +92,8 @@ Ferramenta de apoio da Corregedoria-Geral da Polícia Militar do Estado de Mato 
 <p>Os documentos gerados são <strong>minutas</strong>. Só passam a valer como ato administrativo depois da sua revisão e da assinatura da autoridade competente. Havendo divergência entre o documento e os autos, <strong>prevalecem os autos</strong>.</p>
 <h3>1.7. O despacho nunca menciona a ferramenta</h3>
 <p>O despacho é ato pessoal da autoridade e vale pela assinatura de quem o firma. Por isso, o despacho gerado <strong>não traz nenhuma menção ao JAPRO</strong>, a inteligência artificial ou a documento interno da ferramenta, nem código ou marca visível do sistema. Se você encontrar alguma referência desse tipo, retire-a antes de assinar. O Relatório Sintético, ao contrário, é documento de apoio e identifica a ferramenta.</p>
-<hr />
-<h2>2. Como acessar o JAPRO</h2>
+
+<h2 id="c2">2. Como acessar o JAPRO</h2>
 <h3>2.1. Onde fica</h3>
 <p>O endereço oficial é <strong>https://japro-cicp.github.io</strong>. Nessa página há o botão <strong>«Abrir o JAPRO»</strong> e o contato do Plantão da Corregedoria.</p>
 <p>O JAPRO funciona dentro do <strong>Gemini</strong> (o assistente de inteligência artificial do Google), na ferramenta chamada <strong>Canvas</strong>, e roda no seu navegador.</p>
@@ -81,11 +116,12 @@ Ferramenta de apoio da Corregedoria-Geral da Polícia Militar do Estado de Mato 
 <h3>2.4. Atualizações de versão</h3>
 <p>As atualizações do JAPRO chegam sozinhas: ao abrir o sistema pelo link oficial, ele já carrega a versão mais recente. O número da versão aparece no rodapé da tela («JAPRO · Corregedoria-Geral da PMMT · versão …»), seguido de «código conferido pelo link oficial», e é registrado no Relatório Sintético.</p>
 <p>Cada versão publicada é assinada digitalmente pela Corregedoria-Geral, com o número da versão e a data, e o carregador do link oficial confere essa assinatura antes de abrir o sistema. Código sem assinatura válida, diferente do assinado ou mais antigo que a última versão já conferida não é executado: o sistema abre a última versão válida já conferida ou mostra a tela <strong>«JAPRO não foi carregado por segurança»</strong> (veja o item 11.1). Cada documento gerado registra a origem do programa (link oficial ou cópia local), e o Verificar integridade mostra essa informação.</p>
+<p>O sistema também avisa quando alguém tenta salvar a página, ver o código ou copiar um trecho grande da tela. Uma janela explica que a ação fica registrada e pergunta se a pessoa quer prosseguir. São registrados a ação, a data, a hora, a chave do emissor, a versão e o navegador. Nenhum trecho do processo é registrado. Baixar o relatório ou o despacho pelos botões não gera esse aviso.</p>
 <h3>2.5. Uso no celular e no tablet</h3>
 <p>O JAPRO funciona no computador, no celular e no tablet. Em telas menores, a área de trabalho passa de duas colunas para uma, as janelas mostram os botões empilhados e os avisos flutuantes ficam mais compactos. As dicas «?» dos campos abrem com um toque e fecham com outro toque (ou ao tocar fora).</p>
 <p>Para processos grandes, prefira o computador: a leitura de centenas de páginas é mais confortável numa tela maior, e a conferência dos documentos fica mais fácil.</p>
-<hr />
-<h2>3. Primeiro acesso: o registro da chave pelo e-mail institucional</h2>
+
+<h2 id="c3">3. Primeiro acesso: o registro da chave pelo e-mail institucional</h2>
 <h3>3.1. O que é a «chave de emissor»</h3>
 <p>Cada navegador em que o JAPRO é usado cria, no primeiro uso, uma <strong>chave de emissor</strong> própria. Ela funciona como uma assinatura eletrônica do JAPRO: vai dentro de cada relatório, despacho e comunicado que você gerar e identifica de onde o documento saiu. A identificação curta da chave tem o formato <strong>XXXX-XXXX-XXXX</strong>.</p>
 <p>Para ligar essa chave a você, é preciso <strong>registrá-la uma única vez em cada navegador</strong>, confirmando o seu e-mail institucional com um código de 6 dígitos. O registro é obrigatório: o sistema é de uso exclusivo dos militares da PMMT, e nenhuma aba aparece antes dele.</p>
@@ -118,9 +154,9 @@ Ferramenta de apoio da Corregedoria-Geral da Polícia Militar do Estado de Mato 
 <p>Se o quadro mostrar «ainda não criada», clique em <strong>«Gerar minha chave»</strong>.</p>
 <h3>3.5. Chave bloqueada</h3>
 <p>Se aparecer a mensagem <strong>«Chave de emissor bloqueada»</strong> ou «O acesso deste navegador ao JAPRO está suspenso pela administração do sistema», os downloads de relatórios, despachos e comunicados ficam suspensos naquele navegador. A análise na tela continua disponível para consulta. Procure o administrador do sistema na Corregedoria-Geral (CICP) para saber o motivo e pedir a liberação.</p>
-<hr />
-<h2>4. Conhecendo a tela</h2>
-<p>No topo da tela ficam o brasão, a identificação «JAPRO · Juízo de Admissibilidade Processual» e as abas. A aba que abre por padrão é <strong>«Análise»</strong>. No rodapé ficam a versão do sistema e o botão <strong>«Encerrar sessão e apagar dados deste navegador»</strong>.</p>
+
+<h2 id="c4">4. Conhecendo a tela</h2>
+<p>No topo da tela ficam o brasão, a identificação «JAPRO: Juízo de Admissibilidade Processual» e as abas. A aba que abre por padrão é <strong>«Análise»</strong>. No rodapé ficam a versão do sistema e o botão <strong>«Encerrar sessão e apagar dados deste navegador»</strong>.</p>
 <h3>4.1. Aba «Apresentação»</h3>
 <p>É o documento institucional do sistema, assinado pela CICP. Explica o fluxo do juízo de admissibilidade, os cinco resultados possíveis, os fundamentos da padronização, a natureza da ferramenta e a responsabilidade do usuário, os mecanismos de segurança e a cadeia de custódia. Pode ser baixada pelos botões <strong>«Baixar em Word»</strong> e <strong>«Baixar em PDF»</strong>. Por ser material institucional, e não minuta gerada a partir de autos, ela é baixada sem a tela de responsabilidade.</p>
 <h3>4.2. Aba «Fluxograma»</h3>
@@ -128,18 +164,19 @@ Ferramenta de apoio da Corregedoria-Geral da Polícia Militar do Estado de Mato 
 <ul>
 <li><strong>Mover:</strong> clique e arraste o mapa (no celular, arraste com um dedo).</li>
 <li><strong>Aproximar ou afastar:</strong> use o botão de rolagem do mouse, o gesto de pinça ou os botões <strong>+</strong> e <strong>−</strong>. O botão <strong>⤢</strong> ajusta o mapa inteiro à tela, e o percentual mostra o zoom atual.</li>
-<li><strong>Detalhes:</strong> etapas marcadas com um pequeno ponto amarelo têm informações detalhadas. Passe o mouse em cima delas para ver.</li>
-<li>Há também o <strong>«Link externo do fluxograma»</strong>, para abri-lo fora do JAPRO.</li>
+<li><strong>Detalhes:</strong> etapas marcadas com um pequeno ponto azul têm informações detalhadas. Passe o mouse em cima delas para ver.</li>
+<li>Há também o <strong>«Link externo do fluxograma»</strong>, para abri-lo fora do JAPRO. Esse link pede senha, informada pela administração do sistema. Quem não a tem usa o mapa da própria aba, que traz o mesmo conteúdo.</li>
 </ul>
 <h3>4.3. Aba «Análise»</h3>
 <p>É onde o trabalho acontece. Tem três painéis:</p>
 <ol>
 <li><strong>Recepção do expediente</strong>: onde você carrega os arquivos e informa o encarregado e o destinatário.</li>
-<li><strong>Processamento em tempo real</strong>: onde você acompanha cada etapa, com os contadores «Páginas lidas», «Fatos extraídos», «Conferência» e «Tempo restante», e o «Registro técnico do processamento».</li>
+<li><strong>Processamento</strong>: onde você acompanha cada etapa, com os contadores «Páginas lidas», «Fatos extraídos», «Conferência» e «Tempo restante», e o «Registro técnico do processamento».</li>
 <li><strong>Resultado do juízo de admissibilidade</strong>: onde aparecem a decisão sugerida, o Relatório Sintético, o Despacho Fundamentado, os avisos e os botões de download.</li>
 </ol>
 <p>O capítulo 5 explica o uso desta aba passo a passo.</p>
 <h3>4.4. Aba «Base normativa»</h3>
+<p><strong>Onde aparece:</strong> só no arquivo offline, usado pela administração do sistema. No acesso oficial, pelo Gemini, essa aba fica oculta. Ali, o texto das normas citadas é aberto no próprio resultado: abaixo do documento, clique em «Ver o texto das normas citadas neste documento». Para lei, aparece a redação oficial. Para portaria, manual, instrução e resolução, aparece o texto que a base do sistema guarda, com o aviso de quando ele é um resumo.</p>
 <p>Mostra a <strong>base normativa embarcada</strong>: a única fonte de fundamentos que o sistema pode citar. Cada norma aparece numa tabela com ID (identificador), Tema, Norma, Dispositivo e Conteúdo. Qualquer dispositivo citado fora dessa base é bloqueado automaticamente e marcado para conferência no relatório.</p>
 <p>Na mesma aba ficam:</p>
 <ul>
@@ -152,12 +189,13 @@ Ferramenta de apoio da Corregedoria-Geral da Polícia Militar do Estado de Mato 
 <p>Reúne recursos que complementam o JAPRO. Todos abrem em nova aba e não interferem na análise em andamento.</p>
 <ul>
 <li><strong>Gemini Notebook da Corregedoria:</strong> caderno do NotebookLM (Google) carregado com toda a base normativa da PMMT (leis, decretos, portarias, regulamentos e manuais correcionais). Responde a perguntas em linguagem natural citando o trecho e o documento de origem. É útil para confirmar um dispositivo antes de assinar, localizar a norma aplicável ou comparar redações. <strong>Acesso:</strong> entre obrigatoriamente com o e-mail @pm.mt.gov.br; no primeiro acesso, clique em «Solicitar acesso» e peça permissão como «Leitor»; o administrador do caderno libera.</li>
+<li><strong>Assistente de dúvidas do JAPRO:</strong> caderno do Gemini Notebook carregado com este manual. Responde, em linguagem simples, a dúvidas sobre o uso do sistema e indica o trecho do manual de onde tirou a resposta. Não responde sobre o caso concreto nem substitui a leitura dos autos. Acesso: abre com qualquer conta Google, sem pedido de permissão.</li>
 <li><strong>Compêndio Normativo:</strong> pasta compartilhada do Google Drive com os arquivos integrais das normas. Permite abrir o texto original de qualquer norma citada no relatório ou no despacho e conferir a redação literal. <strong>Acesso:</strong> com o e-mail @pm.mt.gov.br; se a pasta pedir permissão, clique em «Solicitar acesso».</li>
 <li><strong>Plantão da Corregedoria:</strong> atendimento por WhatsApp, pelo número <strong>(65) 98170-0385</strong>, sem exigência de conta, para dúvidas sobre o uso do JAPRO e sobre procedimentos correcionais. O botão <strong>«Falar com o Plantão»</strong> abre a conversa no aplicativo ou no WhatsApp Web.</li>
 <li><strong>Verificar integridade e assinatura de um relatório ou despacho:</strong> ferramenta que confere se um documento gerado pelo JAPRO foi alterado (veja o capítulo 9). Aqui também fica o quadro <strong>«Chave de emissor deste navegador»</strong>.</li>
 </ul>
-<hr />
-<h2>5. Fazendo uma análise passo a passo</h2>
+
+<h2 id="c5">5. Fazendo uma análise passo a passo</h2>
 <h3>5.1. Visão geral</h3>
 <ol>
 <li>Carregue os arquivos do processo.</li>
@@ -167,7 +205,7 @@ Ferramenta de apoio da Corregedoria-Geral da Polícia Militar do Estado de Mato 
 <li>Leia o resultado, resolva as pendências, preencha os campos do despacho e baixe os documentos.</li>
 </ol>
 <h3>5.2. Passo 1 – Carregar os arquivos</h3>
-<p>No painel <strong>«1 · Recepção do expediente»</strong>, arraste os arquivos para o quadro <strong>«Arraste os arquivos aqui ou clique para selecionar»</strong>, ou clique nele e escolha os arquivos.</p>
+<p>No painel <strong>«1. Recepção do expediente»</strong>, arraste os arquivos para o quadro <strong>«Arraste os arquivos aqui ou clique para selecionar»</strong>, ou clique nele e escolha os arquivos.</p>
 <p><strong>Formatos aceitos:</strong> PDF (inclusive com mais de 1.000 páginas e digitalizado), DOCX (Word), TXT, JPG e PNG.</p>
 <p><strong>Formatos que precisam de ajuste antes:</strong>
 - <strong>Word antigo (.doc):</strong> salve como .docx ou PDF e carregue de novo.
@@ -178,7 +216,8 @@ Ferramenta de apoio da Corregedoria-Geral da Polícia Militar do Estado de Mato 
 <ul>
 <li><strong>«N página(s) digitalizada(s): serão lidas por leitura óptica»</strong>: o PDF tem páginas que são imagem (documento escaneado). O sistema transcreve essas páginas automaticamente. É normal.</li>
 <li><strong>«arquivo sem paginação: as referências indicarão seções»</strong>: ocorre com Word ou texto, que não têm páginas fixas. O sistema divide o arquivo em seções, e as referências passam a indicar a seção, e não a página.</li>
-<li><strong>«[arquivo] já foi carregado»</strong>: você tentou carregar o mesmo arquivo duas vezes. Nada a fazer.</li>
+<li><strong>«[arquivo] já foi carregado»</strong>: você tentou carregar o mesmo conteúdo duas vezes, ainda que com outro nome. Nada a fazer.</li>
+<li><strong>«Páginas com leitura incompleta»</strong> (aparece no fim, no painel «Antes de assinar»): a resposta do serviço foi cortada nessas páginas, mesmo depois de o sistema tentar ler cada uma em duas partes. Leia essas páginas nos autos e veja se falta algum fato no relatório.</li>
 </ul>
 <p>Para retirar um arquivo antes de iniciar, use a opção de exclusão ao lado dele e confirme «Retirar [arquivo] da análise?».</p>
 <h3>5.3. Passo 2 – Encarregado e destinatário</h3>
@@ -201,24 +240,31 @@ Ferramenta de apoio da Corregedoria-Geral da Polícia Militar do Estado de Mato 
 <li><strong>«Nova análise»</strong>: descarta os arquivos carregados e os resultados da análise atual. <strong>Baixe antes</strong> os documentos que quiser guardar.</li>
 </ul>
 <h3>5.5. Passo 4 – Acompanhar as etapas</h3>
-<p>No painel <strong>«2 · Processamento em tempo real»</strong>, cada etapa mostra o que faz e, ao terminar, o seu resultado. As etapas são:</p>
+<p>O painel «2. Processamento» mostra as 21 etapas da análise, na ordem em que acontecem. A etapa em andamento diz o que está fazendo; a que terminou mostra o resultado. Quando tudo termina, a lista se recolhe numa linha só, para o resultado do caso ficar à vista: clique em «Ver cada etapa» para abrir a lista completa. As etapas são:</p>
 <ol>
-<li><strong>Leitura das páginas digitalizadas</strong>: transcreve as páginas que são imagem. Só ocorre quando o PDF tem páginas sem texto.</li>
-<li><strong>Triagem do documento</strong>: verifica se o arquivo é mesmo uma denúncia ou notícia de fato sobre conduta de policial militar.</li>
-<li><strong>Leitura completa dos autos</strong>: lê todas as páginas e anota cada fato com a página de onde ele saiu. Nenhuma página é pulada.</li>
-<li><strong>Conferência dos trechos</strong>: confere se cada trecho anotado está mesmo escrito na página indicada.</li>
-<li><strong>Organização dos fatos</strong>: junta os fatos repetidos sem perder a página de origem de cada um.</li>
-<li><strong>Matriz de Admissibilidade</strong>: aplica aos fatos os passos da Matriz (Direito Penal Militar e processo disciplinar) e sugere a decisão.</li>
-<li><strong>Revisão jurídica da análise</strong>: uma segunda leitura, independente da primeira, confere a análise, as provas citadas e a lógica da decisão.</li>
-<li><strong>Conferência das normas e das páginas</strong>: confere se cada lei citada existe na base normativa e se cada afirmação indica a página dos autos. O que não passar é retirado ou anotado no relatório. Nesta etapa aparece também o resultado da segunda verificação independente da decisão.</li>
-<li><strong>Conferência da análise com as páginas</strong>: cada afirmação é comparada com a página citada; o que não estiver lá é corrigido ou retirado.</li>
-<li><strong>Exame dos fatos noticiados</strong>: verifica se algum relato de agressão ou de outra irregularidade atribuída a policial ficou sem análise e, se ficou, examina-o antes da redação do despacho.</li>
-<li><strong>Redação do despacho</strong>: redige o despacho a partir da análise já conferida.</li>
-<li><strong>Revisão do despacho</strong>: revisão jurídica e de redação oficial.</li>
-<li><strong>Conferência final do despacho</strong>: cada frase do despacho é comparada com a página que ela cita.</li>
-<li><strong>Montagem dos documentos</strong>: monta o relatório e o despacho para você ler e baixar.</li>
-<li><strong>Coerência entre relatório e despacho</strong>: confere se os dois dizem o mesmo e corrige o que divergir antes de liberar os downloads.</li>
+<li><strong>Integridade do documento de entrada:</strong> antes da leitura, procura no arquivo truques que tentem enganar a análise automática: instruções escondidas, texto invisível, caracteres disfarçados ou imitações das marcações do sistema. O que for encontrado é neutralizado e mostrado a você.</li>
+<li><strong>Leitura das páginas digitalizadas:</strong> transcreve as páginas que são imagem (documento escaneado). Só é usada quando o PDF tem páginas sem texto.</li>
+<li><strong>Triagem do documento:</strong> verifica se o arquivo é mesmo uma denúncia ou notícia de fato sobre conduta de policial militar.</li>
+<li><strong>Leitura completa dos autos:</strong> o sistema lê todas as páginas e anota cada fato com a página de onde ele saiu. Nenhuma página é pulada.</li>
+<li><strong>Conferência dos trechos:</strong> confere se cada trecho anotado está mesmo escrito na página indicada.</li>
+<li><strong>Organização dos fatos:</strong> junta os fatos repetidos sem perder a página de onde cada um saiu.</li>
+<li><strong>Matriz de Admissibilidade:</strong> o sistema aplica aos fatos os passos da Matriz de Admissibilidade (Direito Penal Militar e processo disciplinar) e sugere a decisão.</li>
+<li><strong>Revisão jurídica da análise:</strong> uma segunda leitura, independente da primeira, confere a análise, as provas citadas e a lógica da decisão.</li>
+<li><strong>Conferência das normas e das páginas:</strong> confere se cada lei citada existe na base de normas do sistema e se cada afirmação indica a página dos autos de onde saiu. O que não passar é retirado ou anotado no relatório.</li>
+<li><strong>Conferência da análise com as páginas:</strong> cada afirmação da análise é comparada com a página citada; o que não estiver lá é corrigido ou retirado.</li>
+<li><strong>Exame dos fatos noticiados:</strong> verifica se algum relato de agressão ou de outra irregularidade atribuída a policial ficou sem análise e, se ficou, examina-o nos documentos dos autos antes da redação do despacho.</li>
+<li><strong>Redação do despacho:</strong> o sistema redige o despacho a partir da análise já conferida.</li>
+<li><strong>Revisão do despacho:</strong> uma revisão jurídica e de redação oficial corrige o texto do despacho.</li>
+<li><strong>Conferência final do despacho:</strong> cada frase do despacho é comparada com a página dos autos que ela cita.</li>
+<li><strong>Montagem dos documentos:</strong> monta o relatório e o despacho para você ler e baixar.</li>
+<li><strong>Coerência entre relatório e despacho:</strong> confere se o relatório e o despacho dizem o mesmo (nomes, datas, números, destino, prazos e decisão) e corrige o que divergir antes de liberar os downloads.</li>
+<li><strong>Clareza do texto:</strong> procura trechos difíceis de entender (frases muito longas, parênteses demais, item com mais de uma ordem) e os reescreve sem mudar fatos, números, páginas ou nomes.</li>
+<li><strong>Resolução de pendências:</strong> examina cada pendência que ainda pede ação antes da assinatura. O que tem solução segura é corrigido, e a correção é conferida com as páginas dos autos; o que depende de decisão sua continua na lista, com a explicação.</li>
+<li><strong>Leitura final do despacho:</strong> lê o despacho pronto como a autoridade que vai assiná-lo: verifica se cada trecho é claro, completo e sustentado pelos fatos dos autos. Depois, uma revisão jurídica independente confere se cada norma se aplica ao fato a que está ligada.</li>
+<li><strong>Outros resultados possíveis:</strong> verifica-se, com fundamento na legislação, se outro resultado ou outro tipo de procedimento também seria juridicamente possível para este caso. O resultado indicado não muda.</li>
+<li><strong>Finalização e entrega dos documentos:</strong> atualiza o painel do resultado com o relatório e o despacho finais e guarda o progresso no navegador. O processamento só termina ao fim desta etapa.</li>
 </ol>
+<p>Uma etapa pode aparecer como «Dispensada»: ela não foi necessária naquele processo, e o motivo fica escrito ao lado.</p>
 <p>Os contadores mostram:</p>
 <ul>
 <li><strong>Páginas lidas</strong>: quantas páginas dos autos já foram lidas;</li>
@@ -232,44 +278,62 @@ Ferramenta de apoio da Corregedoria-Geral da Polícia Militar do Estado de Mato 
 <li><strong>«Anexar outro arquivo»</strong>: use se anexou o arquivo errado. O JAPRO analisa denúncias e notícias de fato sobre conduta de policial militar: ofício do Ministério Público ou do Judiciário, reclamação de cidadão, manifestação de ouvidoria, boletim de ocorrência ou termo de declaração.</li>
 <li><strong>«Prosseguir mesmo assim como denúncia»</strong>: use se o documento relata, sim, conduta de policial militar. A análise roda com toda a metodologia, e o relatório registra que o documento foi sinalizado e que você optou por prosseguir.</li>
 </ul>
+<h4>5.6.1. Quando o processo já passou da fase de admissibilidade</h4>
+<p>O juízo de admissibilidade serve para decidir se uma notícia de fato deve ser apurada, e como. Se o arquivo mostra que essa fase já passou, o sistema para antes de decidir e explica o motivo. Isso acontece quando ele encontra, por exemplo, a portaria de um procedimento já instaurado, o relatório final do encarregado, a solução da autoridade, um recurso, um despacho de admissibilidade anterior ou só peças avulsas, como um laudo sem a denúncia.</p>
+<p>A cópia de uma portaria antiga, de uma escala ou de um ofício-resposta, juntada como anexo de uma denúncia nova, não para a análise. O sistema a lê junto com a denúncia.</p>
+<p>A tela mostra o que foi encontrado, com a página, por que o sistema não decide e o que fazer. Depois, oferece três caminhos:</p>
+<ul>
+<li><strong>«Anexar outro arquivo»</strong>: use se o arquivo certo era só a denúncia ou o ofício de origem.</li>
+<li><strong>«Analisar só estas páginas»</strong>: use se há, no meio do processo, uma notícia nova, ainda não apurada. Informe a primeira e a última página dela. O relatório registra que a análise se limitou a essas páginas.</li>
+<li><strong>«Analisar mesmo assim»</strong>: use se o documento é, sim, uma notícia de fato ainda não decidida. O relatório registra a sua escolha.</li>
+</ul>
 <h3>5.7. Quanto tempo leva</h3>
 <p>Depende do tamanho do processo, da quantidade de páginas digitalizadas e do ritmo do serviço de inteligência artificial no momento. O próprio sistema mostra a estimativa em <strong>«Tempo restante»</strong>, que é recalculada continuamente. Processos pequenos terminam bem mais rápido que processos com centenas de páginas. Não feche a aba nem a conversa do Gemini durante o processamento.</p>
+<p><strong>Modelo de menor capacidade:</strong> no Gemini, o sistema escolhe sozinho o modelo mais capaz disponível na sua conta. Se ele atingir um limite momentâneo numa etapa que forma a decisão, o sistema espera até três minutos antes de trocar. Se a troca acontecer no meio da etapa, a etapa é refeita inteira com um só nível de modelo. Nesse caso, o painel «Antes de assinar» avisa quais etapas foram feitas com o modelo menor, e o relatório registra. Leia o despacho com atenção maior ou refaça a análise mais tarde.</p>
 <h3>5.8. Análise anterior dos mesmos autos</h3>
 <p>Fora do Gemini (cópia aberta como arquivo), se você carregar de novo os mesmos autos de uma análise anterior feita no mesmo navegador nas últimas 72 horas, aparece a janela <strong>«Análise anterior encontrada»</strong>, com a etapa em que ela parou e a data. Clique em <strong>«Retomar»</strong> para continuar do ponto em que parou (se a análise já estava concluída, o relatório e o despacho voltam sem reprocessar) ou em <strong>«Cancelar»</strong> para descartá-la e começar do zero. «Mesmos autos» quer dizer os mesmos arquivos, conferidos pela impressão digital (SHA-256) de cada um. No Gemini, a análise não é salva no navegador: cada recarga abre o sistema num endereço novo, onde a análise anterior não seria alcançada nem apagada; baixe os documentos antes de fechar ou recarregar a página.</p>
 <h3>5.9. O «Registro técnico do processamento»</h3>
 <p>Abaixo dos contadores fica o <strong>«Registro técnico do processamento»</strong>, com a hora e a descrição de cada passo. Você não precisa lê-lo no uso normal. Ele é útil quando algo dá errado: a mensagem ali registrada ajuda a identificar em que etapa ocorreu o problema (veja o vídeo 5, «Como registrar um erro»).</p>
-<hr />
-<h2>6. Entendendo o resultado</h2>
-<p>Ao final, o painel <strong>«3 · Resultado do juízo de admissibilidade»</strong> mostra:</p>
-<ul>
-<li>o <strong>Resultado sugerido</strong> (a decisão);</li>
-<li>as abas <strong>«Relatório sintético»</strong> e <strong>«Despacho fundamentado»</strong>, para leitura na tela;</li>
-<li>o painel de avisos (<strong>«Resolva antes de assinar»</strong>, <strong>«Confira»</strong> e <strong>«Ajustes automáticos já feitos»</strong>);</li>
-<li>os botões de download (<strong>PDF</strong>, para leitura e impressão, e <strong>Word</strong>, editável);</li>
-<li>os <strong>Campos do despacho</strong>;</li>
-<li>o quadro <strong>«Outros resultados possíveis»</strong> (veja a seção 6.12).</li>
-</ul>
+
+<h2 id="c6">6. Entendendo o resultado</h2>
+<p>Ao final, o painel «3. Resultado do juízo de admissibilidade» mostra, nesta ordem:</p>
+<ol>
+<li>o <strong>resultado sugerido</strong> (a decisão);</li>
+<li>o quadro <strong>«Confirmações necessárias»</strong>, quando a decisão depende de um dado que os autos não trazem (veja a seção 6.1.1);</li>
+<li>o painel <strong>«Antes de assinar»</strong>, com as listas «Resolva antes de assinar», «Confira» e «Ajustes automáticos já feitos»;</li>
+<li>o relatório e o despacho, para leitura na tela;</li>
+<li>os botões de download (PDF, para leitura e impressão, e Word, editável);</li>
+<li>o quadro «Outros resultados possíveis» (veja a seção 6.12).</li>
+</ol>
+<p>Os «Campos do despacho» ficam abaixo do painel de processamento, na coluna da esquerda. No celular, eles aparecem depois do resultado.</p>
 <h3>6.1. A decisão sugerida</h3>
 <p>É o resultado que a análise indicou: instauração (com o tipo de procedimento), diligências complementares, arquivamento, declínio de competência ou apensamento.</p>
 <p>A decisão é determinada <strong>duas vezes</strong>, de forma independente. Se as duas coincidirem, a etapa «Conferência das normas e das páginas» informa: «A decisão sugerida foi confirmada por uma segunda verificação independente». Se divergirem, o caso é sinalizado como <strong>«Decisão sensível»</strong> na lista «Resolva antes de assinar», com as duas conclusões, e <strong>você escolhe qual prevalece</strong>. O sistema não escolhe sozinho.</p>
 <p><strong>Atenção:</strong> a decisão sugerida é só uma sugestão. Leia os fundamentos no relatório e confira-os nos autos antes de adotar ou alterar a medida.</p>
-<h3>6.2. O Relatório Sintético de Admissibilidade, seção por seção</h3>
-<p>O relatório é o documento de apoio ao analista. Explica o que o sistema leu, como chegou à decisão e o que você deve conferir. Cada afirmação indica a página dos autos.</p>
-<ol>
-<li><strong>Síntese da decisão sugerida</strong>: o resultado proposto, o procedimento, o fundamento e o motivo, em poucas linhas.</li>
-<li><strong>Envolvidos</strong>: as pessoas que aparecem nos autos (militares, vítimas, testemunhas, noticiantes), com a página onde cada uma aparece.</li>
-<li><strong>Peças que instruem os autos</strong>: a lista dos documentos do processo (boletim de ocorrência, termos de depoimento, laudos, decisões, ofícios etc.), com as páginas.</li>
-<li><strong>Preliminares</strong>: questões que precisam ser vistas antes do mérito, como origem do expediente, competência e prazos.</li>
-<li><strong>Aplicação da Matriz de Admissibilidade</strong>: o resultado de cada passo da Matriz (veja o item 6.3).</li>
-<li><strong>Matriz de confrontamento de versões</strong>: uma tabela que coloca lado a lado a versão dos policiais militares, a da vítima ou do noticiante e a das testemunhas.</li>
-<li><strong>Pontos incontroversos e controvertidos</strong>: o que todas as versões confirmam e o que está em disputa.</li>
-<li><strong>Dados funcionais dos militares</strong>: posto ou graduação, círculo hierárquico (oficial, aspirante ou praça), situação (ativo, inativo, aluno) e estabilidade, quando relevantes para o tipo de procedimento.</li>
-<li><strong>Fundamentos normativos utilizados</strong>: as normas citadas, todas da base normativa embarcada.</li>
-<li><strong>Controle de qualidade do processamento</strong>: os «Alertas ao analista», ou seja, todos os pontos de atenção do painel, além de informações sobre a qualidade da leitura e das conferências.</li>
-<li><strong>Identificação dos arquivos analisados (cadeia de custódia digital)</strong>: a impressão digital de cada arquivo analisado, o número de páginas, o tamanho, a versão do sistema, a data e a hora do processamento, as conferências obrigatórias executadas e os arquivos entregues (veja o capítulo 9).</li>
-</ol>
-<p>Quando o arquivo recebido tiver achados de integridade, o relatório traz também a seção <strong>«Integridade do documento de entrada»</strong> (veja o capítulo 8).</p>
-<p>No rodapé de cada página do relatório aparecem o <strong>código de verificação</strong> e a <strong>chave do emissor</strong>.</p>
+<h4>6.1.1. O quadro «Confirmações necessárias»</h4>
+<p>Às vezes a decisão depende de um dado que os autos não trazem: por exemplo, se o militar estava em serviço, se está na ativa ou se a vítima é civil. Nesses casos, o resultado aparece como provisório, e o quadro faz a pergunta. Cada pergunta mostra por que ela importa, em que página conferir e, embaixo de cada resposta, o que muda se você a escolher.</p>
+<ul>
+<li><strong>Você sabe a resposta?</strong> Clique nela. O sistema refaz só a decisão e o texto, sem ler o processo de novo.</li>
+<li><strong>Há mais de uma pergunta?</strong> Marque as respostas e clique em «Aplicar respostas», no fim do quadro. Assim o sistema refaz a decisão uma vez só.</li>
+<li><strong>Os autos não trazem o dado e você também não sabe?</strong> Clique em «Os autos não informam» ou em «Seguir com o resultado provisório». O despacho determina, como diligência, que o dado seja verificado.</li>
+</ul>
+<p>Abaixo das perguntas pode aparecer a linha «Revisão opcional». Ela reúne fatos que só o relato sustenta, sem laudo, outra testemunha ou requisição que os confirme. Você não precisa responder: esses fatos continuam na apuração, que vai verificar o relato.</p>
+<h3>6.2. O Relatório Sintético de Admissibilidade, capítulo por capítulo</h3>
+<p>O relatório é o guia de leitura dos autos para quem vai decidir. Ele explica o que o sistema leu, como chegou ao resultado e o que falta conferir. Cada afirmação indica a página dos autos.</p>
+<ul>
+<li><strong>Folha de rosto:</strong> o resultado sugerido, o expediente, a origem, o local e a data do fato, os autos analisados e a data de emissão.</li>
+<li><strong>1. A decisão em uma página:</strong> o resultado, o motivo, o que falta confirmar e quais outros caminhos cabem ou não cabem.</li>
+<li><strong>2. Como ler estes autos:</strong> um roteiro de leitura. Cada passo diz a que página ir, o que procurar e por que aquilo importa. O número de passos varia conforme o processo.</li>
+<li><strong>3. Quem é quem:</strong> as pessoas do caso, o papel de cada uma e a página em que os autos dizem isso. A vítima menor de 18 anos aparece só pelas iniciais.</li>
+<li><strong>4. Linha do tempo:</strong> os fatos, o trâmite até a análise e os prazos que o despacho fixa. Traz também o rito previsto na norma para o resultado indicado: são prazos gerais, e não datas do caso.</li>
+<li><strong>5. O que aconteceu:</strong> o relato, atribuído a quem o fez, e as versões existentes.</li>
+<li><strong>6. O que os autos provam e o que falta:</strong> uma tabela com os pontos de que a decisão depende. «Consta» é o que os autos trazem; «indicado» é o que eles sugerem, sem confirmar; «falta» é o que não está neles.</li>
+<li><strong>7. O caminho e o porquê:</strong> o enquadramento em tese, os enquadramentos afastados, a prescrição e o que sustenta o despacho. Em alguns casos, traz súmulas do Superior Tribunal de Justiça para consulta. Elas não entram na decisão nem no despacho.</li>
+<li><strong>8. O que o sistema fez:</strong> o que ele leu, o que conferiu e o que não conseguiu verificar, além das ocorrências da análise.</li>
+<li><strong>9. Glossário:</strong> o significado dos termos usados no relatório.</li>
+<li><strong>Anexo:</strong> a identificação dos arquivos analisados e os dados de integridade (veja o capítulo 9 deste manual).</li>
+</ul>
+<p>No rodapé de cada página do relatório aparecem o código de verificação e a chave do emissor.</p>
 <h3>6.3. Os passos da Matriz de Admissibilidade, em linguagem simples</h3>
 <p>A Matriz é o roteiro que a análise segue. Em resumo:</p>
 <ol>
@@ -313,10 +377,8 @@ Ferramenta de apoio da Corregedoria-Geral da Polícia Militar do Estado de Mato 
 <p>São <strong>pontos que o sistema não conseguiu confirmar sozinho</strong>. Verifique cada um nas páginas indicadas dos autos. Exemplos:</p>
 <ul>
 <li><strong>Posto ou graduação não confirmados nos autos</strong>;</li>
-<li><strong>Lotação não confirmada nos autos</strong>;</li>
 <li><strong>Matrícula encontrada perto do nome, sem confirmação</strong>;</li>
-<li><strong>Prazo sugerido não confirmado</strong>;</li>
-<li><strong>Páginas ilegíveis</strong> ou <strong>Páginas não lidas pela IA</strong>;</li>
+<li><strong>Páginas ilegíveis</strong> ou <strong>Páginas não lidas pelo sistema</strong>;</li>
 <li><strong>Frase do despacho a conferir</strong> ou <strong>Frase do relatório a conferir</strong>;</li>
 <li><strong>Análise com confiança baixa</strong>;</li>
 <li><strong>Competência: fato fora da Capital</strong>.</li>
@@ -331,7 +393,7 @@ Ferramenta de apoio da Corregedoria-Geral da Polícia Militar do Estado de Mato 
 <li><strong>Frase ajustada para linguagem neutra</strong> e <strong>Frase ajustada para não antecipar juízo de mérito</strong>;</li>
 <li><strong>Fundamentos fora da base normativa bloqueados</strong>.</li>
 </ul>
-<p>Todos os avisos também constam da seção 10 do Relatório Sintético («Alertas ao analista»).</p>
+<p>Os avisos que dependem da sua conferência ficam no painel da tela. O relatório registra, no capítulo 8, o que o sistema fez e o que não conseguiu verificar.</p>
 <h3>6.6. Correções sugeridas: como aplicar</h3>
 <p>Muitas pendências de «Resolva antes de assinar» e de «Confira» trazem uma forma de correção. Toda correção é <strong>pontual</strong>: só muda a frase, o item ou o dado envolvido; nada mais é reescrito e nenhum processamento é refeito.</p>
 <p>Há três formas:</p>
@@ -380,7 +442,7 @@ Ferramenta de apoio da Corregedoria-Geral da Polícia Militar do Estado de Mato 
 <li><strong>Setor emissor (cabeçalho)</strong>*: nome do setor por extenso (exemplo: «Seção de Justiça e Disciplina do 4º BPM»).</li>
 <li><strong>Referência (expediente de origem)</strong> (opcional): o sistema tenta identificá-la nos autos; confira. Exemplo: «Processo nº 1014061-49.2026.8.11.0002». Se aparecer a sugestão de incluir o tipo do documento ou o número, ela não impede a geração do despacho.</li>
 <li><strong>Nº SIGADOC / protocolo</strong> (opcional).</li>
-<li><strong>Cidade</strong>* (vem «Cuiabá») e <strong>UF</strong>* (vem «MT»).</li>
+<li><strong>Cidade</strong>* (vem em branco: escreva a cidade do seu setor) e <strong>UF</strong>* (vem «MT»).</li>
 <li><strong>Data do despacho</strong>*: vem com a data de hoje.</li>
 </ul>
 <p><strong>Autoridade signatária</strong></p>
@@ -411,13 +473,22 @@ Ferramenta de apoio da Corregedoria-Geral da Polícia Militar do Estado de Mato 
 <p>Campos obrigatórios em branco? Aparece «Preencha os campos destacados em vermelho e clique de novo em baixar».</p>
 <p><strong>Janela «Autorizar a assinatura dos documentos»</strong> (no Gemini, no primeiro download de cada abertura do sistema): a chave do emissor fica guardada num cofre separado do sistema, e é o próprio cofre que pergunta. A janela mostra um <strong>código de 4 algarismos</strong>: digite-o no campo da própria janela e clique em <strong>«Autorizar»</strong>. A autorização vale para até 20 documentos, por até 1 hora; depois disso, a janela aparece de novo. Só autorize se você acabou de pedir um download no JAPRO; se a janela aparecer sem esse pedido, clique em «Recusar». Recusando, o documento sai sem a assinatura do emissor.</p>
 <p>Depois do download, o sistema oferece <strong>«Apagar os dados desta análise deste computador»</strong>: apaga os campos do despacho, o rascunho da justificativa, o comunicado e, fora do Gemini, a análise guardada para retomar. Em computador compartilhado, use essa opção ao terminar. No Gemini, a análise não é salva e o restante fica só na aba, que o navegador apaga ao fechá-la. Fora do Gemini, esses dados são apagados na primeira abertura do sistema depois de 72 horas da última gravação; até essa abertura, continuam no navegador.</p>
+<h4>6.11.1. Caderno do caso</h4>
+<p>Ao lado dos downloads há o botão <strong>«Caderno do caso»</strong>. Ele mostra como montar, na sua conta Google, um caderno do Gemini Notebook só com os documentos deste caso. No caderno, você pergunta em linguagem comum, e a resposta mostra o trecho de onde saiu.</p>
+<ul>
+<li><strong>Use para</strong> achar uma página depressa, comparar duas versões ou conferir se o despacho diz o mesmo que o processo.</li>
+<li><strong>Não use para</strong> decidir o caso nem no lugar da leitura dos autos.</li>
+<li><strong>Quem cria o caderno é você.</strong> O JAPRO prepara o relatório, o despacho e um guia em PDF, mostra seis passos e abre o site em outra aba. Ele não envia nada ao caderno.</li>
+<li><strong>Entre com o e-mail institucional.</strong> Os documentos têm acesso restrito e não devem ir para conta pessoal.</li>
+<li><strong>Exclua o caderno ao terminar.</strong> O último passo mostra como.</li>
+</ul>
 <h3>6.12. Outros resultados possíveis: entender, alterar ou forçar o enquadramento</h3>
-<p>Logo abaixo do resultado, no mesmo painel «3 · Resultado do juízo de admissibilidade», fica o quadro <strong>«Outros resultados possíveis»</strong>. Ele responde a uma pergunta comum na Corregedoria: «o caminho indicado é o melhor, mas haveria outro caminho legalmente possível para este caso?».</p>
+<p>Abaixo dos botões de download, no mesmo painel «3. Resultado do juízo de admissibilidade», fica o quadro <strong>«Outros resultados possíveis»</strong>. Ele responde a uma pergunta comum na Corregedoria: «o caminho indicado é o melhor, mas haveria outro caminho legalmente possível para este caso?».</p>
 <p><strong>O que vale sempre:</strong></p>
 <ul>
 <li>O resultado indicado pelo JAPRO <strong>prevalece</strong>. O quadro não muda nada sozinho; ele só mostra o exame dos outros caminhos.</li>
 <li>O exame é feito <strong>para o caso concreto</strong> que você carregou (os fatos, as pessoas e as páginas dos autos), nunca de forma genérica.</li>
-<li>Tudo se apoia <strong>apenas na base normativa do JAPRO</strong> (aba «Base normativa»). Se o sistema não encontrar fundamento seguro e pertinente, a opção não é apresentada como possível.</li>
+<li>Tudo se apoia <strong>apenas na base normativa do JAPRO</strong> (no Gemini, veja o texto em «Ver o texto das normas citadas neste documento», abaixo do documento; no arquivo offline, há também a aba «Base normativa»). Se o sistema não encontrar fundamento seguro e pertinente, a opção não é apresentada como possível.</li>
 <li>São examinados os cinco resultados — instauração (em cada tipo de procedimento: IPM, Sindicância investigativa, Sindicância Acusatória, Termo Acusatório, Sindicância Demissória, Conselho de Disciplina, Conselho de Justificação e Inquérito Sanitário de Origem), diligências complementares, arquivamento, declínio de competência e apensamento.</li>
 </ul>
 <p>Em qualquer botão do quadro, toque ou passe o mouse no <strong>«?»</strong> para ver, em uma frase, o que ele faz e o que acontece depois.</p>
@@ -450,7 +521,7 @@ Ferramenta de apoio da Corregedoria-Geral da Polícia Militar do Estado de Mato 
 </ol>
 <h4>O que muda no relatório e no despacho</h4>
 <ul>
-<li><strong>Relatório:</strong> a síntese conta, num único parágrafo e em ordem, o que aconteceu (o que o sistema indicou, o que a autoridade adotou, restabeleceu ou pediu e por quê). A tabela com o exame de cada opção fica no <strong>«ANEXO – OUTROS RESULTADOS EXAMINADOS»</strong>, no fim do relatório.</li>
+<li><strong>Relatório:</strong> a síntese conta, num único parágrafo e em ordem, o que aconteceu (o que o sistema indicou, o que a autoridade adotou, restabeleceu ou pediu e por quê). A tabela com o exame de cada opção fica no capítulo 7 do relatório («O caminho e o porquê»), em «As opções, uma a uma».</li>
 <li><strong>Despacho:</strong> sai como ato da autoridade, como se sempre tivesse sido naquele sentido. Ele <strong>não menciona</strong> o resultado anterior, a alteração, a escolha nem o sistema.</li>
 <li><strong>Conselhos:</strong> o Conselho de Disciplina é instaurado pela Corregedoria, com os três oficiais nomeados na portaria (Portaria nº 219/GCG/2009, art. 7º). O Conselho de Justificação depende de nomeação pelo Governador do Estado (Lei nº 3.993/1978, art. 4º); por isso o despacho encaminha os autos ao Comandante-Geral, propondo a submissão do oficial ao Conselho.</li>
 </ul>
@@ -460,8 +531,8 @@ Ferramenta de apoio da Corregedoria-Geral da Polícia Militar do Estado de Mato 
 <li><strong>«Os dados funcionais mudaram depois do exame»</strong>: você alterou posto, graduação ou estabilidade depois do exame. Clique em <strong>«Examinar de novo»</strong>; «Entenda os motivos» e «Forçar enquadramento» voltam a funcionar depois do novo exame.</li>
 <li><strong>Lembre:</strong> o quadro é apoio. A escolha e a assinatura são da autoridade, e a conferência integral do relatório e do despacho continua sendo sua.</li>
 </ul>
-<hr />
-<h2>7. Apensamento e forçar apensamento</h2>
+
+<h2 id="c7">7. Apensamento e forçar apensamento</h2>
 <h3>7.1. Quando usar</h3>
 <p>Use o apensamento quando você souber que <strong>já existe procedimento instaurado sobre o mesmo fato</strong> (por exemplo, um IPM já aberto por portaria). Apensar é juntar o expediente novo ao procedimento existente, para evitar dupla apuração e decisões contraditórias.</p>
 <p>O JAPRO <strong>não consulta outros sistemas</strong>: é você quem informa a existência do procedimento, anexando a portaria.</p>
@@ -507,8 +578,8 @@ Ferramenta de apoio da Corregedoria-Geral da Polícia Militar do Estado de Mato 
 <li>Se o documento da justificativa indicar outro procedimento de destino, o despacho apensa a esse procedimento, e a divergência fica no relatório para você resolver antes de assinar.</li>
 <li>Depois de forçar, você pode clicar em <strong>«Forçar de novo (outra justificativa ou documento)»</strong>.</li>
 </ul>
-<hr />
-<h2>8. Alertas de integridade do arquivo recebido e o Comunicado de alerta</h2>
+
+<h2 id="c8">8. Alertas de integridade do arquivo recebido e o Comunicado de alerta</h2>
 <h3>8.1. O que é</h3>
 <p>Antes da análise, o JAPRO examina os arquivos recebidos à procura de trechos preparados para influenciar a leitura automática, e não o processo. Quando encontra algo assim, o sistema <strong>neutraliza o trecho</strong> antes que ele chegue ao motor de análise: o trecho não influencia o resultado. Ao mesmo tempo, mostra um alerta para você conferir.</p>
 <p>Há dois níveis:</p>
@@ -534,7 +605,7 @@ Ferramenta de apoio da Corregedoria-Geral da Polícia Militar do Estado de Mato 
 <li>Clique em <strong>«Li e entendi»</strong>. Os downloads só são liberados depois dessa confirmação, que fica registrada com data e hora («Lido e entendido em …»). Se você tentar baixar antes, aparece a janela «Antes de baixar, leia o alerta de integridade», com as opções «Cancelar», «Ver os detalhes» e «Li e entendi».</li>
 <li>Decida se a ocorrência merece providência. Essa decisão é sua. Se merecer, gere o Comunicado de alerta (item 8.4).</li>
 </ol>
-<p><strong>Onde o alerta aparece nos documentos:</strong> o despacho <strong>não menciona</strong> esses achados. O Relatório Sintético os registra na seção <strong>«Integridade do documento de entrada»</strong>, com nível, achado, local e trecho.</p>
+<p><strong>Onde o alerta aparece nos documentos:</strong> o despacho <strong>não menciona</strong> esses achados. O Relatório Sintético registra a ocorrência de forma resumida, no capítulo 7, em <strong>«Ocorrências da análise»</strong>: diz quantos trechos foram encontrados e em que páginas, sem reproduzir o trecho. O detalhe (achado, local e trecho) fica só no quadro da tela; se precisar guardá-lo, gere o Comunicado de alerta (item 8.4).</p>
 <p><strong>Não tire conclusões precipitadas.</strong> Um alerta não prova que alguém agiu de má-fé: elementos estranhos podem surgir em qualquer etapa de produção, conversão, digitalização ou tramitação do arquivo. Por isso, o comunicado gerado pelo sistema registra fatos e não atribui autoria a ninguém.</p>
 <h3>8.3. Se aparecer um ponto de «Atenção»</h3>
 <p>O quadro <strong>«Atenção – pontos a conferir na integridade do documento de entrada»</strong> lista sinais que podem ser legítimos. Confira cada um no documento original. Não é preciso confirmar leitura para baixar.</p>
@@ -572,8 +643,8 @@ Ferramenta de apoio da Corregedoria-Geral da Polícia Militar do Estado de Mato 
 <p>Se houver também pontos de atenção, aparece a opção <strong>«Incluir também os pontos de atenção»</strong>, identificados como tal no comunicado.</p>
 <p>Clique em <strong>«Gerar comunicados»</strong>. Depois, baixe cada documento no formato desejado. Antes do download aparece a tela de responsabilidade, como nos despachos. <strong>Confira o texto e as imagens antes de assinar e encaminhar.</strong></p>
 <p>O comunicado registra que o arquivo recebido foi preservado sem alteração, indica a impressão digital (SHA-256) do arquivo para conferir qualquer cópia e declara que os elementos foram desconsiderados na análise. O Relatório Sintético registra os comunicados gerados.</p>
-<hr />
-<h2>9. Cadeia de custódia e conferência de autenticidade dos documentos</h2>
+
+<h2 id="c9">9. Cadeia de custódia e conferência de autenticidade dos documentos</h2>
 <h3>9.1. Para que serve</h3>
 <p>A cadeia de custódia digital permite provar, a qualquer tempo:</p>
 <ul>
@@ -583,7 +654,7 @@ Ferramenta de apoio da Corregedoria-Geral da Polícia Militar do Estado de Mato 
 </ul>
 <h3>9.2. Os elementos de identificação</h3>
 <ul>
-<li><strong>Impressão digital (código SHA-256):</strong> funciona como o DNA do arquivo. Basta mudar uma vírgula para que ela mude por completo. O Relatório Sintético registra a impressão digital de cada arquivo analisado (seção 11).</li>
+<li><strong>Impressão digital (código SHA-256):</strong> funciona como o DNA do arquivo. Basta mudar uma vírgula para que ela mude por completo. O Relatório Sintético registra a impressão digital de cada arquivo analisado (anexo do relatório).</li>
 <li><strong>Código de verificação:</strong> aparece no rodapé de cada página do relatório. É calculado sobre o texto e revela a troca, a inclusão ou a retirada de letra, algarismo ou pontuação feita depois da geração (inclusive letra de outro alfabeto parecida com a latina). Não diferencia maiúsculas de minúsculas, aspas nem a quantidade de espaços. Documentos emitidos antes de 08/11/2026 usam a conferência antiga, que não percebe mudança só de pontuação, acento ou espaço; o Verificar integridade avisa quando é o caso.</li>
 <li><strong>Chave do emissor:</strong> também no rodapé do relatório, no formato XXXX-XXXX-XXXX. Identifica o navegador em que o documento foi gerado.</li>
 <li><strong>Assinatura digital do relatório:</strong> vai dentro do arquivo e protege, de uma só vez, o texto, o código, as impressões digitais dos autos e o vínculo com o despacho da mesma análise.</li>
@@ -592,19 +663,24 @@ Ferramenta de apoio da Corregedoria-Geral da Polícia Militar do Estado de Mato 
 <p>Essas assinaturas são do JAPRO e <strong>não substituem a assinatura oficial do processo</strong>.</p>
 <h3>9.3. Como conferir um documento</h3>
 <ol>
-<li>Abra a aba <strong>«Outras ferramentas de apoio»</strong> e vá ao quadro <strong>«Verificar integridade e assinatura de um relatório ou despacho»</strong>.</li>
-<li>Arraste para o quadro <strong>«Arraste aqui o relatório, os arquivos originais e o despacho ou clique para escolher»</strong> os arquivos que quer conferir, todos de uma vez:</li>
-<li>o <strong>relatório</strong> baixado (Word ou PDF);</li>
-<li>se quiser, os <strong>arquivos originais dos autos</strong>;</li>
-<li>se quiser, o <strong>despacho</strong>.</li>
-<li>Leia o resultado.</li>
+<li>Abra a aba «Outras ferramentas de apoio» e vá ao quadro «Verificar integridade e assinatura de um relatório ou despacho».</li>
+<li>Em «O que você deseja conferir?», escolha o que você tem em mãos: só o relatório, só o despacho, só os autos ou uma combinação deles. Se não souber o que é cada arquivo, escolha «Não sei».</li>
+<li>Se houver despacho, informe em que forma ele está: o arquivo baixado do sistema, um PDF do SIGADOC, só o texto copiado ou papel.</li>
+<li>Leia o quadro que aparece. Ele diz se a conferência é possível, para que serve e quais arquivos são necessários. Se não for possível, explica o motivo e o que fazer.</li>
+<li>Coloque cada arquivo no campo próprio e clique em «Conferir».</li>
+<li>Leia o resultado de cada arquivo: o que significa, os motivos possíveis e o que fazer agora.</li>
 </ol>
-<p>Nada é enviado pela internet: tudo é calculado no seu computador. A conferência funciona em qualquer computador e em qualquer navegador atualizado, sem depender da máquina em que o documento foi gerado.</p>
-<p><strong>Atenção:</strong> o sistema não guarda cópia dos processos analisados. Quem guarda a impressão digital dos autos e do despacho é o próprio relatório. Por isso:</p>
-<ul>
-<li><strong>a denúncia ou o processo, sozinho, não pode ser conferido</strong>: arraste-o junto com o relatório da mesma análise;</li>
-<li>o <strong>despacho</strong> gerado na versão atual pode ser conferido sozinho, pela assinatura invisível.</li>
-</ul>
+<p>Nada é enviado pela internet: tudo é calculado no seu navegador.</p>
+<div class="tb"><table><tr><th>O que você tem</th><th>Dá para conferir?</th></tr>
+<tr><td>Só o relatório</td><td>Sim.</td></tr>
+<tr><td>Só o despacho, no arquivo baixado do sistema</td><td>Sim. Se o texto mudou, a tela mostra onde.</td></tr>
+<tr><td>Despacho em PDF do SIGADOC, ou só o texto copiado</td><td>Sim, com o relatório da mesma análise.</td></tr>
+<tr><td>Despacho em papel ou digitalizado</td><td>Não. É uma imagem, e a conferência compara textos exatos. Peça o arquivo original.</td></tr>
+<tr><td>Só a denúncia ou o processo</td><td>Não. Quem guarda a identificação desses arquivos é o relatório da mesma análise.</td></tr>
+<tr><td>O relatório e os autos</td><td>Sim. O resultado diz se o arquivo é o mesmo que foi analisado.</td></tr>
+<tr><td>O despacho e os autos</td><td>Só o despacho. Para os autos, junte o relatório.</td></tr>
+<tr><td>Os três</td><td>Sim. É a conferência completa.</td></tr></table></div>
+<p><strong>Regra de reconhecimento:</strong> um relatório ou um despacho só é reconhecido como produzido pelo JAPRO quando passa nessa conferência. A validade do ato continua sendo a da assinatura da autoridade.</p>
 <h3>9.4. Como ler o resultado</h3>
 <p><strong>Relatório:</strong></p>
 <ul>
@@ -640,8 +716,8 @@ Ferramenta de apoio da Corregedoria-Geral da Polícia Militar do Estado de Mato 
 <li>Meses depois, surge a dúvida sobre qual versão do processo foi analisada: arraste o relatório e o PDF que você tem, e o sistema diz se é exatamente o mesmo arquivo.</li>
 <li>Você quer saber se o despacho que está no processo é o mesmo que o sistema gerou com aquele relatório: arraste os dois juntos.</li>
 </ol>
-<hr />
-<h2>10. Privacidade, sigilo e encerramento de sessão</h2>
+
+<h2 id="c10">10. Privacidade, sigilo e encerramento de sessão</h2>
 <h3>10.1. Por que isso importa</h3>
 <p>Os autos contêm dados pessoais, protegidos pela Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018, conhecida como LGPD), e o inquérito é sigiloso (Código de Processo Penal Militar, art. 16). Quem usa o JAPRO deve cuidar desse sigilo.</p>
 <h3>10.2. Para onde vão os dados</h3>
@@ -675,8 +751,8 @@ Ferramenta de apoio da Corregedoria-Geral da Polícia Militar do Estado de Mato 
 <li>Os arquivos já baixados no computador <strong>não são afetados</strong>.</li>
 <li>Os relatórios já emitidos continuam conferindo como assinados pela chave antiga. Os próximos sairão com uma chave nova, e o sistema pedirá o registro dela antes do próximo uso.</li>
 </ul>
-<hr />
-<h2>11. Solução de problemas</h2>
+
+<h2 id="c11">11. Solução de problemas</h2>
 <p>Cada problema traz o <strong>sintoma</strong> (o que você vê), a <strong>causa provável</strong> e <strong>o que fazer</strong>. Se nada resolver, procure o Plantão da Corregedoria pelo WhatsApp (65) 98170-0385.</p>
 <h3>11.1. Acesso e abertura</h3>
 <p><strong>Sintoma: o link abre uma página em branco, preta ou com a mensagem «Algo deu errado».</strong>
@@ -736,7 +812,7 @@ Ferramenta de apoio da Corregedoria-Geral da Polícia Militar do Estado de Mato 
 <p><strong>Sintoma: o arquivo é muito grande.</strong>
 - Não há limite de tamanho, e o JAPRO lê PDFs com mais de mil páginas. Processos grandes levam mais tempo. Prefira o computador e mantenha a aba aberta até o fim.</p>
 <p><strong>Sintoma: o PDF é digitalizado (escaneado).</strong>
-- É aceito. O sistema avisa quantas páginas são digitalizadas e as lê por leitura óptica. Se algumas não puderem ser lidas, aparece o aviso «Páginas ilegíveis» ou «Páginas não lidas pela IA» em «Confira»: leia essas páginas você mesmo nos autos.</p>
+- É aceito. O sistema avisa quantas páginas são digitalizadas e as lê por leitura óptica. Se algumas não puderem ser lidas, aparece o aviso «Páginas ilegíveis» ou «Páginas não lidas pelo sistema» em «Confira»: leia essas páginas você mesmo nos autos.</p>
 <p><strong>Sintoma: as referências mostram «seção» em vez de «página».</strong>
 - Causa: o arquivo (Word ou texto) não tem paginação fixa. As referências indicam seções. Se precisar de página, converta o arquivo para PDF e carregue o PDF.</p>
 <p><strong>Sintoma: «A análise já começou com este arquivo. Use “Nova análise” para recomeçar».</strong>
@@ -750,6 +826,14 @@ Ferramenta de apoio da Corregedoria-Geral da Polícia Militar do Estado de Mato 
 <p><strong>Sintoma: a análise parou no meio com uma mensagem de erro do serviço de inteligência artificial (por exemplo, nenhum modelo disponível no momento).</strong>
 - Causa provável: indisponibilidade ou limite momentâneo do serviço.
 - O que fazer: aguarde alguns minutos e clique em <strong>«Retomar da etapa interrompida»</strong>. O que já foi feito fica guardado, e a análise continua do ponto em que parou.</p>
+<p><strong>Sintoma: «o serviço não respondeu».</strong>
+- Causa provável: o serviço está lento ou a conexão caiu. Nenhuma chamada fica esperando para sempre: depois de cinco a dez minutos, conforme a etapa, o sistema tenta de novo ou para com este aviso.
+- O que fazer: clique em «Retomar da etapa interrompida». O que já foi lido está guardado.</p>
+<p><strong>Sintoma: «a cota do dia acabou».</strong>
+- Causa: a conta chegou ao limite diário do serviço.
+- O que fazer: retome no dia seguinte. Na versão para computador, você também pode escolher outro modelo ou outro motor na aba «Motores de IA».</p>
+<p><strong>Sintoma: «O computador está sem internet».</strong>
+- O que fazer: reconecte. O sistema continua sozinho; se ele parar, clique em «Retomar da etapa interrompida».</p>
 <p><strong>Sintoma: a análise está demorando.</strong>
 - O que fazer: acompanhe o «Tempo restante», que se ajusta ao ritmo real. Processos grandes e digitalizados demoram mais. Não feche a aba. Se o processamento parecer travado por muito tempo, clique em «Interromper» e depois em «Retomar da etapa interrompida».</p>
 <p><strong>Sintoma: cliquei em «Interromper» sem querer.</strong>
@@ -796,9 +880,21 @@ Ferramenta de apoio da Corregedoria-Geral da Polícia Militar do Estado de Mato 
 - Causa: a lei não permitiu fixar o número de dias com segurança para o caso.
 - O que fazer: informe o número de dias no campo «Prazo», se quiser. Sem ele, o despacho dirá «no prazo legal, a ser fixado na portaria».</p>
 <p><strong>Sintoma: a decisão sugerida me parece errada.</strong>
-- O que fazer: a decisão é sua. Leia a seção 1 e a seção 5 do relatório, confira os fatos nas páginas citadas e adote a medida que entender correta, ajustando o despacho. Se o sistema tiver errado, registre o erro (vídeo 5) e avise o Plantão.</p>
+- O que fazer: a decisão é sua. Leia os capítulos 1 e 7 do relatório, confira os fatos nas páginas citadas e adote a medida que entender correta, ajustando o despacho. Se o sistema tiver errado, registre o erro (vídeo 5) e avise o Plantão.</p>
 <p><strong>Sintoma: o relatório cita página errada ou fato que não está nos autos.</strong>
 - O que fazer: prevalecem os autos. Corrija o documento e registre o erro (vídeo 5).</p>
+<p><strong>Sintoma: aviso «Frases retiradas do despacho».</strong>
+- Causa: o texto proposto trazia pessoa, matrícula ou data que os autos não citam, ou afirmava culpa antes da apuração. A frase sai inteira.
+- O que fazer: leia o despacho e veja se o sentido continua completo. Se o dado for verdadeiro, junte a página que o comprova e refaça a análise.</p>
+<p><strong>Sintoma: aviso «Possível crime militar sem laudo nos autos».</strong>
+- Causa: há notícia de lesão em situação que, em tese, é crime militar, o laudo não está nos autos e o resultado indicado é só disciplinar.
+- O que fazer: no quadro «Outros resultados possíveis», peça antes o laudo, por diligências, ou troque para Inquérito Policial Militar, em que o encarregado manda fazer o exame. A sindicância sozinha não apura crime militar (Portaria nº 128/GCG/2009, art. 35).</p>
+<p><strong>Sintoma: aviso «Atestado ou exame de sanidade do investigado».</strong>
+- Causa: os autos citam atestado médico, licença de saúde ou exame de sanidade mental junto ao nome do investigado.
+- O que fazer: leia a página indicada. O resultado não muda. Se houver dúvida sobre a capacidade do militar, avise o encarregado: a questão se resolve dentro do procedimento.</p>
+<p><strong>Sintoma: faixa vermelha «Sistema copiado sem autorização».</strong>
+- Causa: o código do arquivo aberto foi alterado depois de assinado.
+- O que fazer: feche o arquivo e use o link oficial. Os documentos gerados na cópia alterada trazem o aviso no rodapé e não são reconhecidos.</p>
 <h3>11.6. Verificação de autenticidade</h3>
 <p><strong>Sintoma: a verificação reprovou o documento («ALTERADO»).</strong>
 - Causa provável: o texto foi modificado depois de gerado, ou o arquivo pertence a outra análise.
@@ -824,8 +920,8 @@ Ferramenta de apoio da Corregedoria-Geral da Polícia Militar do Estado de Mato 
 <h3>11.8. Vídeos e recursos de apoio</h3>
 <p><strong>Sintoma: o vídeo, o Gemini Notebook ou o Compêndio pede permissão.</strong>
 - O que fazer: entre com a conta institucional @pm.mt.gov.br. No Gemini Notebook e no Compêndio, clique em «Solicitar acesso» (no Notebook, peça permissão como «Leitor») e aguarde a liberação pelo administrador.</p>
-<hr />
-<h2>12. Perguntas frequentes</h2>
+
+<h2 id="c12">12. Perguntas frequentes</h2>
 <p><strong>1. O que é o JAPRO?</strong>
 É a ferramenta da Corregedoria-Geral da PMMT, elaborada pela CICP, de apoio ao juízo de admissibilidade de denúncias e notícias de fato envolvendo policiais militares.</p>
 <p><strong>2. O JAPRO decide por mim?</strong>
@@ -875,11 +971,11 @@ Porque ele é incompatível com o investigado (por exemplo, posto inferior ao de
 <p><strong>24. Quanto tempo leva uma análise?</strong>
 Depende do tamanho do processo e das páginas digitalizadas. O campo «Tempo restante» mostra a estimativa atualizada.</p>
 <p><strong>25. Posso parar e continuar depois?</strong>
-Sim. Clique em «Interromper» e, depois, em «Retomar da etapa interrompida». Se fechar a página, carregue os mesmos autos no mesmo navegador e escolha «Retomar».</p>
+Sim, com a página aberta: clique em «Interromper» e, depois, em «Retomar da etapa interrompida». Se fechar a página, depende do acesso. No Gemini, a análise não é salva: será preciso começar de novo (item 5.8). No arquivo offline, carregue os mesmos autos no mesmo navegador e escolha «Retomar».</p>
 <p><strong>26. O que significa «Resolva antes de assinar»?</strong>
 São pendências que mudam o conteúdo do documento. Resolva cada uma ou confirme a decisão antes de assinar.</p>
 <p><strong>27. O que significa «Confira»?</strong>
-São pontos que o sistema não conseguiu confirmar sozinho. Verifique cada um nas páginas indicadas.</p>
+São pontos que mudam o documento e que o sistema não conseguiu confirmar sozinho. Verifique cada um nas páginas indicadas dos autos. O que o próprio sistema já resolveu não aparece aqui: vai para «Ajustes automáticos já feitos».</p>
 <p><strong>28. O que significa «Ajustes automáticos já feitos»?</strong>
 São correções que o sistema já fez no texto. Servem só para informação.</p>
 <p><strong>29. O que é «Decisão sensível»?</strong>
@@ -911,7 +1007,7 @@ Que o arquivo recebido tem trechos que parecem preparados para influenciar a lei
 <p><strong>42. O alerta máximo significa que alguém fraudou o documento?</strong>
 Não necessariamente. Elementos estranhos podem surgir em qualquer etapa de produção, conversão ou tramitação do arquivo. A avaliação sobre eventual providência é sua.</p>
 <p><strong>43. O despacho cita o alerta de integridade?</strong>
-Não. O alerta consta só do Relatório Sintético, na seção «Integridade do documento de entrada».</p>
+Não. A ocorrência consta só do Relatório Sintético, de forma resumida, em «Ocorrências da análise».</p>
 <p><strong>44. Para que serve o Comunicado de alerta?</strong>
 Para comunicar oficialmente os achados de integridade, com localização e imagens, para apuração, para sugerir abertura de procedimento ou para pedir ao remetente a verificação e o reenvio do original.</p>
 <p><strong>45. Posso gerar mais de um comunicado?</strong>
@@ -933,14 +1029,14 @@ Clique em «Encerrar sessão e apagar dados deste navegador», no rodapé, e con
 <p><strong>53. O que acontece com os documentos já emitidos quando encerro a sessão?</strong>
 Continuam válidos e conferindo como assinados pela chave antiga. Os arquivos já baixados não são afetados.</p>
 <p><strong>54. O que é a aba «Base normativa»?</strong>
-É a única fonte de fundamentos que o sistema pode citar. Dispositivo fora dela é bloqueado e marcado para conferência.</p>
+É a lista das normas que o sistema pode citar. Dispositivo fora dela é bloqueado e marcado para conferência. A aba só aparece no arquivo offline; no Gemini, use «Ver o texto das normas citadas neste documento», abaixo do documento, na tela de resultado.</p>
 <p><strong>55. Onde consulto o texto integral de uma norma?</strong>
 No Compêndio Normativo ou no Gemini Notebook da Corregedoria, na aba «Outras ferramentas de apoio».</p>
 <p><strong>56. Como registro um erro do sistema?</strong>
 Assista ao vídeo 5, «Como registrar um erro», e entre em contato com o Plantão da Corregedoria.</p>
 <p><strong>57. Como falo com o Plantão?</strong>
 Pelo WhatsApp (65) 98170-0385, ou pelo botão «Falar com o Plantão», na aba «Outras ferramentas de apoio».</p>
-<hr />
+
 <p><strong>58. O JAPRO pode indicar um caminho diferente do que ele mesmo sugeriu?</strong>
 Sim. No quadro «Outros resultados possíveis», o sistema examina, para o caso concreto, se outro resultado também seria legalmente possível. O resultado indicado continua prevalecendo até que a autoridade decida alterá-lo (seção 6.12).</p>
 <p><strong>59. Se eu alterar o enquadramento, o despacho vai dizer que houve mudança?</strong>
@@ -951,7 +1047,7 @@ Porque a legislação não admite aquele resultado no caso. O pedido fica regist
 Sim. Clique em «Restabelecer este resultado» na opção indicada inicialmente pelo sistema. A decisão e o despacho originais voltam como eram.</p>
 <p><strong>62. Com indício de crime militar, posso instaurar sindicância em vez de IPM?</strong>
 Só se o caso trouxer fundamento concreto para isso; o sistema mostra essa possibilidade com a ressalva de que a sindicância não apura crime militar e com ciência ao Ministério Público. Se houver ordem do Juízo ou requisição do Ministério Público para instaurar IPM, a troca não é possível.</p>
-<h2>13. Glossário</h2>
+<h2 id="c13">13. Glossário</h2>
 <p><strong>Alerta máximo (de integridade):</strong> aviso de que o arquivo recebido tem trechos que parecem preparados para influenciar a leitura automática. O sistema os neutraliza; a conferência e a decisão sobre providências são do analista.</p>
 <p><strong>Apensamento:</strong> juntada de um expediente a um procedimento já existente que trata do mesmo fato, para evitar dupla apuração.</p>
 <p><strong>Arquivamento:</strong> encerramento do expediente sem instauração de procedimento, por falta de justa causa.</p>
@@ -997,8 +1093,8 @@ Só se o caso trouxer fundamento concreto para isso; o sistema mostra essa possi
 <p><strong>SIGADOC:</strong> sistema de gestão de documentos usado na tramitação dos expedientes.</p>
 <p><strong>Sindicância:</strong> procedimento de apuração. Pode ser investigativa, acusatória ou demissória.</p>
 <p><strong>Termo Acusatório:</strong> processo administrativo disciplinar não demissório.</p>
-<hr />
-<h2>14. Onde obter ajuda</h2>
+
+<h2 id="c14">14. Onde obter ajuda</h2>
 <h3>14.1. Vídeos de treinamento</h3>
 <p>Os vídeos estão na aba <strong>«Como usar»</strong> e também nos endereços abaixo (Google Drive; se pedir permissão, entre com a conta institucional). Se é a sua primeira vez, assista na ordem.</p>
 <ol>
@@ -1030,6 +1126,8 @@ Só se o caso trouxer fundamento concreto para isso; o sistema mostra essa possi
 <li><strong>Compêndio Normativo</strong>: pasta do Google Drive com o texto integral das normas (e-mail @pm.mt.gov.br).</li>
 <li><strong>Página oficial</strong>: https://japro-cicp.github.io, com o acesso ao sistema.</li>
 </ul>
-<hr />
+
 <p><em>JAPRO · ferramenta de apoio à decisão da Autoridade de Polícia Judiciária Militar. A decisão e a assinatura são sempre do analista e da autoridade competente.</em></p>
-</body></html>
+</main>
+</body>
+</html>
