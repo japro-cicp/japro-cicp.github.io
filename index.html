@@ -16,81 +16,229 @@
 <meta property="og:url" content="https://japro-cicp.github.io/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#111922">
+<link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="brasao-pmmt.png">
 <style>
+@font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{--tinta:#111922;--aco:#9fb2c4;--azul:#1f4a73;--papel:#fff;--chao:#e9edf1;--texto:#18212a;--sec:#4b5966;--linha:#c4cdd6;--marca:#cfe3a4;--lado:clamp(20px,6vw,104px)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:#f1f3f4;color:#1b2127;font:16px/1.6 -apple-system,"Segoe UI",Roboto,Arial,sans-serif}
-a{color:#24486b}
-a:focus-visible,summary:focus-visible{outline:3px solid #2b5f8f;outline-offset:3px}
-p,li,td,dd{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
-header.topo{background:#fff;border-bottom:1px solid #d3d9de}
-.topo .in{max-width:880px;margin:0 auto;padding:18px 20px;display:flex;gap:18px;align-items:center}
-.topo img{height:72px;width:auto;flex:none}
-.topo .org{margin:0;font-size:14px;line-height:1.4;color:#56616b;text-align:left}
-.topo h1{margin:2px 0 0;font-size:24px;line-height:1.25}
-main{max-width:880px;margin:0 auto;padding:28px 20px 48px}
-h2{font-size:21px;line-height:1.3;margin:0 0 10px}
-h3{font-size:17px;line-height:1.35;margin:0 0 4px}
-p{margin:0 0 12px}
-footer{max-width:880px;margin:0 auto;padding:0 20px 36px;font-size:14px;color:#56616b}
-footer p{text-align:left}
-.abrir{background:#fff;border:1px solid #d3d9de;border-radius:4px;padding:26px}
-.btn{display:inline-block;padding:14px 26px;border-radius:4px;background:#24486b;color:#fff;font-weight:700;font-size:17px;line-height:1.3;text-decoration:none}
-.btn:hover{background:#1b3854}
-.abrir .btn{margin:6px 0 16px}
-.nota{margin:0;padding-top:14px;border-top:1px solid #d3d9de;font-size:15px;color:#3b454d}
-section{margin-top:36px}
-ol.pas{margin:0;padding-left:24px}ol.pas li{margin:0 0 8px;padding-left:4px}
-dl.prob{margin:0;border-top:1px solid #d3d9de}
-dl.prob div{display:grid;grid-template-columns:minmax(0,17em) minmax(0,1fr);gap:4px 24px;padding:14px 0;border-bottom:1px solid #d3d9de}
-dl.prob dt{font-weight:600;text-align:left}dl.prob dd{margin:0}
-.aj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.aj p{font-size:15px;margin:0 0 6px;text-align:left}
-@media (max-width:680px){.topo img{height:58px}.topo h1{font-size:20px}.abrir{padding:20px}.abrir .btn{display:block;text-align:center}dl.prob div,.aj{grid-template-columns:minmax(0,1fr)}}
+body{margin:0;background:var(--papel);color:var(--texto);font:400 17px/1.6 Archivo,"Segoe UI",Roboto,Arial,sans-serif}
+h1,h2,h3,p,ol,dl,dd{margin:0}
+h1,h2{font-stretch:112%;font-weight:640;letter-spacing:-.022em;text-wrap:balance}
+h2{font-size:clamp(29px,3.5vw,46px);line-height:1.1}
+h3{font-size:20px;line-height:1.3;font-weight:640}
+a{color:var(--azul)}
+:focus-visible{outline:3px solid #4d94d6;outline-offset:3px}
+.just{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.sec{padding:clamp(64px,9vw,128px) var(--lado)}
+.lim{max-width:1240px;margin:0 auto}
+
+/* abertura */
+.capa{position:relative;isolation:isolate;overflow:hidden;background:var(--tinta);color:#fff;min-height:min(100svh,900px);display:flex;flex-direction:column;padding:0 var(--lado)}
+.capa:before{content:"";position:absolute;z-index:-1;top:-13%;right:max(-120px,calc(50vw - 860px));height:134%;aspect-ratio:1176/1752;background:url(balanca.webp) center/100% 100% no-repeat;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24%,#000 82%,transparent);mask-image:linear-gradient(90deg,transparent,#000 24%,#000 82%,transparent)}
+.capa .lim{width:100%}
+.id{display:flex;align-items:center;gap:16px;padding:26px 0}
+.id img{height:66px;width:auto}
+.id p{font-size:15.5px;line-height:1.35}.id span{display:block;color:var(--aco)}
+.id nav{margin-left:auto;display:flex;gap:28px}
+.id nav a{color:#fff;text-decoration:none;font-size:15.5px;padding:8px 0;border-bottom:1px solid transparent}.id nav a:hover{border-color:#fff}
+.capa .tx{margin:auto 0;padding:20px 0 56px;max-width:640px}
+.nome{font-size:21px;font-weight:640;line-height:1.35;margin-bottom:20px}.nome span{display:block;font-weight:400;color:var(--aco)}
+h1{font-size:clamp(37px,min(4.7vw,8.4vh),74px);line-height:1.04}
+.capa .sub{margin-top:22px;font-size:clamp(17px,1.35vw,19px);line-height:1.55;max-width:30em;color:#dbe4ec}
+.acoes{display:flex;flex-wrap:wrap;align-items:center;gap:16px 30px;margin-top:30px}
+.btn{display:inline-block;background:#fff;color:var(--tinta);font-weight:680;font-size:19px;line-height:1.2;padding:19px 34px;text-decoration:none;border-radius:3px}
+.btn:hover{background:#d5e3ef}.btn:active{transform:translateY(1px)}
+.capa .l2{color:#fff;text-underline-offset:5px}
+.aviso{margin-top:22px;font-size:15px;line-height:1.5;color:var(--aco);max-width:36em}
+
+/* a origem de cada fato */
+.orig{background:var(--chao)}
+.orig .cab{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 72px;align-items:end;margin-bottom:52px}
+.prova{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:28px 72px;align-items:start}
+.fatos{border-top:2px solid var(--texto)}
+.fatos button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid #b3bec8;padding:21px 0;font:inherit;font-size:18px;line-height:1.45;color:var(--sec);cursor:pointer}
+.fatos button b{align-self:start;font-weight:600;font-size:15.5px;line-height:1.7;white-space:nowrap}
+.fatos button:hover{color:var(--texto)}
+.fatos button[aria-pressed=true]{color:var(--texto);font-weight:600}
+.fatos button[aria-pressed=true] b{background:var(--marca);padding:0 9px}
+.prova small{display:block;margin-top:16px;font-size:14.5px;color:var(--sec)}
+.autos{position:relative;min-height:350px;margin:0 28px 28px 0}
+.pag{position:absolute;inset:0;background:#fff;border:1px solid #b9c4ce;padding:36px clamp(22px,3.4vw,46px) 58px;transition:transform .5s cubic-bezier(.2,.75,.2,1);transform:translate(calc(var(--p)*14px),calc(var(--p)*14px));z-index:calc(5 - var(--p))}
+.pag h3{font-size:18px;padding-bottom:14px;margin-bottom:16px;border-bottom:1px solid var(--linha)}
+.pag p{font-size:16.5px;line-height:1.72}
+.pag i{position:absolute;right:clamp(22px,3.4vw,46px);bottom:22px;font-style:normal;font-size:14.5px;color:var(--sec)}
+.pag mark{background:linear-gradient(var(--marca),var(--marca)) 0 0/0 100% no-repeat;color:inherit}
+.pag.on mark{background-size:100% 100%;transition:background-size .7s .3s ease-out}
+
+/* o que sai da análise */
+.saida .duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 72px;margin-top:52px}
+.saida .duo>div{border-top:2px solid var(--texto);padding-top:20px}
+.saida .duo h3{font-size:27px;font-stretch:110%;letter-spacing:-.012em;margin-bottom:10px}
+.dec{margin-top:clamp(56px,7vw,88px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.55fr);gap:24px 72px}
+.dec ul{list-style:none;margin:0;padding:0;columns:2;column-gap:44px}
+.dec h3{padding-top:12px}
+.dec li{break-inside:avoid;border-bottom:1px solid var(--linha);padding:12px 0;font-size:18px;line-height:1.4}
+
+/* primeiro acesso */
+.passos{background:var(--azul);color:#fff}
+.passos ol{list-style:none;padding:0;counter-reset:p;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:56px}
+.passos li{counter-increment:p;position:relative;padding:34px 44px 0 0;border-top:2px solid rgba(255,255,255,.45)}
+.passos li:before{content:counter(p);position:absolute;top:-23px;left:0;width:44px;height:44px;border-radius:50%;background:#fff;color:var(--azul);font-weight:700;font-size:20px;display:grid;place-items:center}
+.passos h3{margin:8px 0 8px;font-size:22px}.passos p{color:#e3ecf4}
+.passos a{color:#fff}
+
+/* problemas e ajuda */
+.prob{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.55fr);gap:36px 72px;align-items:start}
+.prob .in{margin-top:16px;color:var(--sec)}
+details{border-bottom:1px solid var(--linha)}details:first-child{border-top:2px solid var(--texto)}
+summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) 18px;gap:20px;align-items:center;padding:21px 0;font-size:19px;font-weight:600;line-height:1.4}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";width:11px;height:11px;border-right:2px solid var(--azul);border-bottom:2px solid var(--azul);transform:translateY(-3px) rotate(45deg);transition:transform .2s}
+details[open] summary:after{transform:translateY(3px) rotate(225deg)}
+details p{padding:0 38px 24px 0}
+.ajuda{background:var(--chao);padding-bottom:clamp(56px,7vw,96px);padding-top:clamp(56px,7vw,96px)}
+.ajuda .g{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr) minmax(0,1fr);gap:44px 64px;align-items:start}
+.ajuda .tel{display:block;font-size:clamp(33px,4vw,54px);font-weight:640;font-stretch:112%;letter-spacing:-.025em;line-height:1.1;margin:12px 0 16px;color:var(--texto);text-decoration:none;white-space:nowrap}
+.ajuda .tel:hover{color:var(--azul)}
+.ajuda p{margin:8px 0 14px;color:var(--sec)}
+.ajuda a:not(.tel){font-weight:600;text-underline-offset:4px}
+.fim{background:var(--tinta);color:#fff;padding:52px var(--lado)}
+.fim .lim{display:flex;flex-wrap:wrap;gap:28px 48px;align-items:center}
+.fim img{height:84px}.fim p{flex:1 1 320px;color:var(--aco);font-size:15.5px}.fim strong{display:block;color:#fff;font-size:18px;font-weight:640}
+@media (max-width:900px){
+ .orig .cab,.prova,.dec,.prob,.saida .duo,.ajuda .g{grid-template-columns:minmax(0,1fr)}
+ .saida .duo>div+div{margin-top:40px}.prova{gap:36px}
+ .passos ol{grid-template-columns:minmax(0,1fr);margin-top:36px}
+ .passos li{border-top:0;border-left:2px solid rgba(255,255,255,.45);margin-left:22px;padding:4px 0 38px 42px}.passos li:last-child{padding-bottom:0}
+ .passos li:before{top:0;left:-23px}.passos h3{margin-top:0}
+}
+@media (max-width:640px){
+ .capa{min-height:0}.capa:before{top:0;right:-34%;height:auto;width:118%;opacity:.6;-webkit-mask-image:linear-gradient(180deg,#000 30%,transparent 80%),linear-gradient(90deg,transparent,#000 30%);-webkit-mask-composite:source-in;mask-image:linear-gradient(180deg,#000 30%,transparent 80%),linear-gradient(90deg,transparent,#000 30%);mask-composite:intersect}
+ .id{padding:18px 0}.id nav{display:none}.id img{height:56px}
+ .capa .tx{padding:150px 0 48px}.nome{font-size:18px;margin-bottom:14px}
+ .btn{display:block;width:100%;text-align:center}
+ .dec ul{columns:1}.autos{min-height:430px;margin-right:16px}.pag{transform:translate(calc(var(--p)*8px),calc(var(--p)*8px))}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pag,.pag.on mark,summary:after{transition:none}}
+@media print{.capa{min-height:0}.capa:before{display:none}}
+/* refinamento */
+h1{font-size:clamp(34px,min(3.7vw,7.4vh),58px);line-height:1.07}
+.capa .tx{max-width:660px;padding:8px 0 40px}
+.capa .sub{margin-top:18px}.acoes{margin-top:24px}.aviso{margin-top:18px}
+.nome{font-size:clamp(30px,2.6vw,40px);font-stretch:118%;font-weight:760;line-height:1.05;margin-bottom:clamp(18px,3.2vh,30px)}
+.nome span{font-size:18px;font-stretch:100%;line-height:1.4;margin-top:6px}
+.sec{padding-top:clamp(56px,7vw,100px);padding-bottom:clamp(56px,7vw,100px)}
+.ajuda{padding-top:clamp(48px,5vw,72px);padding-bottom:clamp(48px,5vw,72px)}
+.passos li:last-child{border-color:transparent}
+.folha{height:270px;overflow:hidden;background:var(--chao);padding:32px 40px 0;margin-bottom:26px}
+.folha>div{height:100%;background:#fff;border:1px solid #b9c4ce;border-bottom:0;padding:26px 30px;font-size:15px;line-height:1.5}
+.folha strong{display:block;font-size:17px;padding-bottom:12px;margin-bottom:6px;border-bottom:1px solid var(--linha)}
+.folha span{display:flex;justify-content:space-between;gap:16px;padding:7px 0;border-bottom:1px solid var(--linha)}
+.folha b{align-self:center;font-weight:600;background:var(--marca);padding:0 7px;white-space:nowrap}
+.saida .duo>div{border-top:0;padding-top:0}
+@media (min-width:641px) and (max-width:1100px){
+ .capa:before{right:-300px;opacity:.75;-webkit-mask-image:linear-gradient(90deg,transparent 22%,#000 62%);mask-image:linear-gradient(90deg,transparent 22%,#000 62%)}
+ .capa .tx{max-width:min(460px,52vw)}h1{font-size:clamp(34px,4.6vw,46px)}
+}
+@media (min-width:901px) and (max-height:720px){
+ .id{padding:14px 0}.id img{height:54px}.capa .tx{padding:0 0 20px}
+ .capa .sub{margin-top:14px}.btn{padding:15px 30px}.acoes{margin-top:18px}.aviso{margin-top:12px}
+}
+@media (max-width:640px){
+ .capa:before{top:64px;right:-22%;width:92%;opacity:.85;-webkit-mask-image:linear-gradient(180deg,#000 22%,transparent 46%),linear-gradient(90deg,transparent 2%,#000 40%);mask-image:linear-gradient(180deg,#000 22%,transparent 46%),linear-gradient(90deg,transparent 2%,#000 40%);-webkit-mask-composite:source-in;mask-composite:intersect}
+ .capa .tx{padding:188px 0 40px}.nome{font-size:34px}.nome span{font-size:17px}
+ .folha{padding:22px 20px 0;height:250px}.folha>div{padding:20px}
+}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.aviso,.nome span{color:#c3d0dc}
+:focus-visible{outline-color:#1f4a73}.capa :focus-visible,.passos :focus-visible,.fim :focus-visible{outline-color:#fff}
+.autos{display:grid;min-height:0}
+.pag{position:relative;inset:auto;grid-area:1/1;min-height:340px;padding-bottom:22px;display:flex;flex-direction:column}
+.pag i{position:static;margin-top:auto;padding-top:24px;text-align:right}
+.ajuda .tel{white-space:normal;overflow-wrap:anywhere}
+.ajuda .g>*,.passos li,.fatos button>*{min-width:0}h1,h2,h3{overflow-wrap:break-word}
+.ajuda h2{margin-bottom:44px}
+.ajuda a:not(.tel),.capa .l2{display:inline-block;padding:11px 0}.so{display:none!important}
+@media (max-width:640px){.so{display:inline-block!important}.acoes{gap:6px 28px}.btn{margin-bottom:8px}}
 </style>
+<noscript><style>.autos{display:block}.pag{transform:none;margin-bottom:16px;min-height:0}.fatos button{pointer-events:none}</style></noscript>
 </head>
 <body>
-<header class="topo"><div class="in">
-  <img src="brasao-pmmt.png" alt="Brasão da Polícia Militar do Estado de Mato Grosso">
-  <div><p class="org">Polícia Militar do Estado de Mato Grosso<br>Corregedoria-Geral</p><h1>JAPRO: Juízo de Admissibilidade Processual</h1></div>
-</div></header>
-<main>
-<div class="abrir">
-  <h2>Abrir o sistema</h2>
-  <p>O JAPRO lê a denúncia ou a notícia de fato, sugere a medida cabível e prepara o relatório e a minuta do despacho. Cada informação indica a página dos autos de onde saiu. A decisão e a assinatura são sempre da autoridade.</p>
-  <a class="btn" href="https://gemini.google.com/share/d/1Rz-jy3Pm4ZCZLZwj1LgnfxoDHy672gqI" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Abrir o JAPRO</a>
-  <p class="nota">Use sempre este botão. Cópias do sistema recebidas por mensagem não têm a conferência de segurança do código.</p>
-</div>
-
-<section aria-labelledby="t2">
-  <h2 id="t2">No primeiro acesso</h2>
-  <ol class="pas">
-    <li>Entre com o seu e-mail institucional (@pm.mt.gov.br).</li>
-    <li>O sistema envia um código de 6 dígitos a esse e-mail. Digite o código na tela para registrar a sua chave neste navegador.</li>
-    <li>Carregue o processo e siga as orientações da tela. O <a href="manual.html">manual do usuário</a> explica cada passo.</li>
-  </ol>
-</section>
-
-<section aria-labelledby="t3">
-  <h2 id="t3">Se algo não sair como o esperado</h2>
-  <dl class="prob">
-    <div><dt>A tela ficou em branco ou preta, ou apareceu “Algo deu errado”</dt><dd>Recarregue a página uma vez. Se continuar assim, fale com o Plantão da Corregedoria.</dd></div>
-    <div><dt>Ficou parado em “Carregando o JAPRO…”</dt><dd>Recarregue a página do Gemini: tecla F5 no computador ou, no celular, puxe a tela para baixo.</dd></div>
-    <div><dt>Apareceu “O JAPRO está sendo atualizado”</dt><dd>Uma versão nova está sendo publicada. Aguarde alguns minutos e recarregue a página.</dd></div>
-    <div><dt>Apareceu “JAPRO não foi carregado por segurança”</dt><dd>O código disponível naquele momento não passou na conferência da assinatura digital e não foi executado. Avise o Plantão da Corregedoria.</dd></div>
-  </dl>
-</section>
-
-<section aria-labelledby="t4">
-  <h2 id="t4">Ajuda</h2>
-  <div class="aj">
-    <div><h3>Manual do usuário</h3><p>Do primeiro acesso ao documento pronto, com solução de problemas.</p><a href="manual.html">Ler o manual</a></div>
-    <div><h3>Assistente de dúvidas</h3><p>Responde a qualquer hora, com base no manual. Abre com qualquer conta Google.</p><a href="https://notebook.google.com/notebook/1b096059-d82c-4543-91c9-320c52bba42f" target="_blank" rel="noopener noreferrer">Perguntar ao assistente</a></div>
-    <div><h3>Plantão da Corregedoria</h3><p>WhatsApp (65) 98170-0385.</p><a href="https://wa.me/5565981700385?text=Ol%C3%A1%2C%20preciso%20de%20orienta%C3%A7%C3%A3o%20sobre%20o%20sistema%20JAPRO." target="_blank" rel="noopener noreferrer">Falar com o plantão</a></div>
+<header class="capa">
+  <div class="lim id">
+    <img src="brasao-pmmt.png" width="60" height="66" alt="Brasão da Polícia Militar do Estado de Mato Grosso">
+    <p>Corregedoria-Geral<span>Polícia Militar do Estado de Mato Grosso</span></p>
+    <nav aria-label="Atalhos"><a href="#acesso">Primeiro acesso</a><a href="#problemas">Problemas</a><a href="manual.html">Manual</a></nav>
   </div>
-</section>
+  <div class="lim" style="margin-top:auto;margin-bottom:auto"><div class="tx">
+    <p class="nome">JAPRO<span>Juízo de Admissibilidade Processual</span></p>
+    <h1>Da denúncia ao despacho, com a página dos autos em cada fato.</h1>
+    <p class="sub">O JAPRO lê a denúncia ou a notícia de fato, sugere a medida cabível e prepara o relatório e a minuta do despacho. A decisão e a assinatura são sempre da autoridade.</p>
+    <div class="acoes"><a class="btn" href="https://gemini.google.com/share/d/1Rz-jy3Pm4ZCZLZwj1LgnfxoDHy672gqI" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Abrir o JAPRO<span class="vh"> (abre em nova aba)</span></a><a class="l2" href="manual.html">Ler o manual do usuário</a><a class="l2 so" href="#problemas">Resolver um problema</a></div>
+    <p class="aviso">Entre sempre pelo botão “Abrir o JAPRO”. Não use cópias recebidas por mensagem: elas podem ter sido alteradas. O sistema usa inteligência artificial e pode errar: confira tudo nos autos antes de assinar.</p>
+  </div></div>
+</header>
+<main>
+<section class="sec orig" aria-labelledby="t1"><div class="lim">
+  <div class="cab"><h2 id="t1">Cada fato do relatório leva à página de onde saiu</h2><p class="just">O relatório indica a página de cada fato. Abra essa página e confira o trecho antes de decidir. Toque em um fato para ver como funciona.</p></div>
+  <div class="prova">
+    <div><div class="fatos" role="group" aria-label="Fatos do relatório">
+      <button type="button" aria-pressed="true" data-p="0"><span>Um rádio portátil não foi localizado na conferência do material.</span><b>Página 1</b></button>
+      <button type="button" aria-pressed="false" data-p="1"><span>O rádio foi retirado às 7h10, sem registro de devolução.</span><b>Página 2</b></button>
+      <button type="button" aria-pressed="false" data-p="2"><span>Não há imagens da sala no período.</span><b>Página 3</b></button>
+    </div><small>Exemplo com autos fictícios. Nenhum dado é real.</small><p class="vh" role="status"></p></div>
+    <div class="autos">
+      <article class="pag on" style="--p:0"><h3>Comunicação de falta de material</h3><p>Durante a conferência mensal da reserva de material, <mark>não foi localizado um rádio portátil que consta da relação de carga.</mark> Foram feitas buscas nas demais seções, sem resultado. Encaminha-se para as providências cabíveis.</p><i>Exemplo fictício, página 1 dos autos</i></article>
+      <article class="pag" style="--p:1"><h3>Livro da reserva de material</h3><p>Saídas do dia: dois coletes, uma lanterna e um rádio portátil. <mark>Rádio portátil retirado às 7h10. O campo de devolução está em branco.</mark> Os demais itens foram devolvidos às 19h05, no fim do serviço.</p><i>Exemplo fictício, página 2 dos autos</i></article>
+      <article class="pag" style="--p:2"><h3>Resposta do setor de monitoramento</h3><p>Em atenção ao pedido, informa-se que <mark>a câmera da sala estava em manutenção no período, e não há imagens gravadas.</mark> As câmeras do corredor funcionavam, e as gravações foram preservadas.</p><i>Exemplo fictício, página 3 dos autos</i></article>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec saida" aria-labelledby="t2"><div class="lim">
+  <h2 id="t2">Dois documentos ao fim da análise</h2>
+  <div class="duo">
+    <div><div class="folha" aria-hidden="true"><div><strong>Relatório</strong><span>Fatos narrados <b>Página 1</b></span><span>Livro da reserva <b>Página 2</b></span><span>Imagens da sala <b>Página 3</b></span><span>O que falta conferir</span></div></div><h3>Relatório</h3><p class="just">É o guia de leitura para quem vai decidir. Mostra os fatos, as provas, a medida sugerida, o motivo e o que ainda falta conferir, com a página de cada informação.</p></div>
+    <div><div class="folha" aria-hidden="true"><div><strong>Despacho</strong><span>Do relatório</span><span>Da análise de admissibilidade</span><span>Da fundamentação</span><span>Da decisão</span></div></div><h3>Minuta do despacho</h3><p class="just">É uma proposta de texto, que a autoridade revisa, corrige e assina. Traz relatório, análise, fundamentação e decisão, com as normas aplicadas ao caso, em Word e em PDF.</p></div>
+  </div>
+  <div class="dec"><h3>Medidas que o sistema pode sugerir</h3>
+    <ul><li>Inquérito Policial Militar</li><li>Sindicância, conselho e outros procedimentos</li><li>Diligências complementares</li><li>Apensamento a procedimento em curso</li><li>Declínio de competência</li><li>Arquivamento</li></ul></div>
+</div></section>
+
+<section class="sec passos" id="acesso" aria-labelledby="t3"><div class="lim">
+  <h2 id="t3">No primeiro acesso</h2>
+  <ol>
+    <li><h3>Informe os seus dados</h3><p>Nome, posto ou graduação e e-mail institucional, terminado em @pm.mt.gov.br.</p></li>
+    <li><h3>Digite o código</h3><p>O sistema envia 6 dígitos a esse e-mail. Com o código, este navegador fica registrado em seu nome. Em outro computador ou navegador, repita o registro.</p></li>
+    <li><h3>Carregue o processo</h3><p>Siga as orientações da tela. O <a href="manual.html">manual do usuário</a> explica cada passo.</p></li>
+  </ol>
+</div></section>
+
+<section class="sec" id="problemas" aria-labelledby="t4"><div class="lim prob">
+  <div><h2 id="t4">Se algo não sair como o esperado</h2><p class="in">Toque na mensagem que apareceu para ver o que fazer.</p></div>
+  <div>
+    <details open><summary>A tela ficou em branco ou preta, ou apareceu “Algo deu errado”</summary><p class="just">Recarregue a página uma vez. Se continuar assim, fale com o Plantão da Corregedoria.</p></details>
+    <details><summary>Ficou parado em “Carregando o JAPRO…”</summary><p class="just">Recarregue a página do Gemini: tecla F5 no computador ou, no celular, puxe a tela para baixo.</p></details>
+    <details><summary>Apareceu “O JAPRO está sendo atualizado”</summary><p class="just">Uma versão nova está sendo publicada. Aguarde alguns minutos e recarregue a página.</p></details>
+    <details><summary>Apareceu “JAPRO não foi carregado por segurança”</summary><p class="just">O código disponível naquele momento não passou na conferência da assinatura digital e não foi executado. Avise o Plantão da Corregedoria.</p></details>
+  </div>
+</div></section>
+
+<section class="sec ajuda" aria-labelledby="t5"><div class="lim"><h2 id="t5">Ajuda</h2><div class="g">
+  <div><h3>Plantão da Corregedoria</h3><a class="tel" href="https://wa.me/5565981700385?text=Ol%C3%A1%2C%20preciso%20de%20orienta%C3%A7%C3%A3o%20sobre%20o%20sistema%20JAPRO." target="_blank" rel="noopener noreferrer">(65) 98170-0385<span class="vh"> (abre em nova aba)</span></a><p>Atendimento por WhatsApp. Toque no número para abrir a conversa.</p></div>
+  <div><h3>Manual do usuário</h3><p>Do primeiro acesso ao documento pronto, com solução de problemas.</p><a href="manual.html">Ler o manual</a></div>
+  <div><h3>Assistente de dúvidas</h3><p>Responde a qualquer hora, com base no manual. Abre com qualquer conta Google.</p><a href="https://notebook.google.com/notebook/1b096059-d82c-4543-91c9-320c52bba42f" target="_blank" rel="noopener noreferrer">Perguntar ao assistente<span class="vh"> (abre em nova aba)</span></a></div>
+</div></div></section>
 </main>
-<footer><p>JAPRO, ferramenta de apoio à decisão da Autoridade de Polícia Judiciária Militar. Corregedoria-Geral da PMMT.</p></footer>
+<footer class="fim"><div class="lim"><img src="brasao-pmmt.png" width="76" height="84" alt=""><p><strong>Corregedoria-Geral da Polícia Militar do Estado de Mato Grosso</strong>JAPRO, ferramenta de apoio à decisão da Autoridade de Polícia Judiciária Militar.</p><a class="btn" href="https://gemini.google.com/share/d/1Rz-jy3Pm4ZCZLZwj1LgnfxoDHy672gqI" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Abrir o JAPRO<span class="vh"> (abre em nova aba)</span></a></div></footer>
+<script>
+(function(){var B=[].slice.call(document.querySelectorAll(".fatos button")),P=[].slice.call(document.querySelectorAll(".pag")),S=document.querySelector("[role=status]");
+function v(i){B.forEach(function(x,j){x.setAttribute("aria-pressed",j===i)});P.forEach(function(p,j){p.style.setProperty("--p",(j-i+P.length)%P.length);p.classList.toggle("on",j===i);p.setAttribute("aria-hidden",j!==i)})}
+v(0);B.forEach(function(b,i){b.onclick=function(){v(i);S.textContent=P[i].querySelector("i").textContent+": "+P[i].querySelector("mark").textContent;
+if(matchMedia("(max-width:900px)").matches)document.querySelector(".autos").scrollIntoView({block:"nearest",behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})}})})();
+</script>
 </body>
 </html>
