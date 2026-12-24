@@ -166,6 +166,7 @@ code{background:#f1f3f4;padding:1px 5px;border-radius:3px;font-size:.92em}blockq
 <li><strong>Aproximar ou afastar:</strong> use o botão de rolagem do mouse, o gesto de pinça ou os botões <strong>+</strong> e <strong>−</strong>. O botão <strong>⤢</strong> ajusta o mapa inteiro à tela, e o percentual mostra o zoom atual.</li>
 <li><strong>Detalhes:</strong> etapas marcadas com um pequeno ponto azul têm informações detalhadas. Passe o mouse em cima delas para ver.</li>
 <li>Há também o <strong>«Link externo do fluxograma»</strong>, para abri-lo fora do JAPRO. Esse link pede senha, informada pela administração do sistema. Quem não a tem usa o mapa da própria aba, que traz o mesmo conteúdo.</li>
+<li><strong>Tabela de decisão:</strong> abaixo do mapa, clique em «Tabela de decisão» para ver em que condições o sistema sugere cada medida, o motivo e as normas. A tabela sai das próprias regras do sistema e segue a ordem de precedência delas.</li>
 </ul>
 <h3>4.3. Aba «Análise»</h3>
 <p>É onde o trabalho acontece. Tem três painéis:</p>
@@ -457,7 +458,11 @@ code{background:#f1f3f4;padding:1px 5px;border-radius:3px;font-size:.92em}blockq
 <ul>
 <li><strong>Prazo (dias)</strong> (opcional): se você deixar em branco, o sistema propõe o prazo previsto em lei para o caso (por exemplo, 40 dias para IPM com investigado solto, conforme o CPPM, art. 20) e o mostra com a marca «proposto pelo sistema» e a norma. Você pode alterar. Se a lei não permitir fixar o número de dias com segurança, o despacho dirá «no prazo legal, a ser fixado na portaria».</li>
 </ul>
-<p><strong>Valores lembrados:</strong> o navegador lembra alguns campos do último uso (marcados «lembrado»), para poupar digitação. Confira se valem para o despacho atual. <strong>Destinatário, prazo e encarregado nunca são lembrados.</strong> O botão <strong>«Limpar campos lembrados»</strong> apaga esses valores.</p>
+<p><strong>Norma que você quer acrescentar</strong></p>
+<ul>
+<li><strong>Norma indicada pela autoridade</strong> (opcional): o sistema só cita norma cujo texto está na base dele. Para citar outra, escreva o nome, o número, o ano e o artigo. Ela entra no despacho como indicação da autoridade, e o relatório registra que o sistema não conferiu o texto. Leia a norma na fonte oficial antes de assinar.</li>
+</ul>
+<p><strong>Valores lembrados:</strong> o navegador lembra alguns campos do último uso (marcados «lembrado»), para poupar digitação. Confira se valem para o despacho atual. <strong>Destinatário, prazo, encarregado e norma indicada nunca são lembrados.</strong> O botão <strong>«Limpar campos lembrados»</strong> apaga esses valores.</p>
 <p><strong>Mudou prazo, encarregado ou destinatário depois da redação?</strong> Ao baixar, aparece a janela «Campos alterados após a redação». Clique em <strong>«Reescrever»</strong> para o sistema refazer o despacho com os novos valores, sem reler o processo, ou em «Cancelar» para baixar o documento como está.</p>
 <h3>6.11. Baixando os documentos (PDF e Word)</h3>
 <p>Para cada documento há dois botões: <strong>PDF</strong> (leitura e impressão) e <strong>Word</strong> (editável, .docx). O download passa por algumas telas, na ordem abaixo. Recusar em qualquer delas não baixa nada.</p>
@@ -468,7 +473,7 @@ code{background:#f1f3f4;padding:1px 5px;border-radius:3px;font-size:.92em}blockq
 <li><strong>«Cancelar»</strong>.</li>
 <li><strong>Alerta de integridade</strong> (só se houver alerta máximo ainda não lido): veja o capítulo 8.</li>
 <li><strong>Responsabilidade do usuário</strong>: tela que lembra que o documento foi gerado por ferramenta de apoio com inteligência artificial e que a conferência integral é sua. Clique em <strong>«Li e vou conferir integralmente»</strong>.</li>
-<li><strong>Arquivo pronto</strong>: mostra o nome e o tamanho do arquivo. Clique em <strong>«Baixar»</strong>. Se o ambiente bloquear o download, use <strong>«Abrir em nova aba»</strong> e salve pelo navegador.</li>
+<li><strong>Arquivo pronto</strong>: mostra o nome e o tamanho do arquivo. O sistema lê o arquivo de volta e diz se ele confere com o texto da tela; se faltar algum trecho, a janela mostra qual, e você pode baixar no outro formato. Clique em <strong>«Baixar»</strong>. Se o ambiente bloquear o download, use <strong>«Abrir em nova aba»</strong> e salve pelo navegador.</li>
 </ol>
 <p>Campos obrigatórios em branco? Aparece «Preencha os campos destacados em vermelho e clique de novo em baixar».</p>
 <p><strong>Janela «Autorizar a assinatura dos documentos»</strong> (no Gemini, no primeiro download de cada abertura do sistema): a chave do emissor fica guardada num cofre separado do sistema, e é o próprio cofre que pergunta. A janela mostra um <strong>código de 4 algarismos</strong>: digite-o no campo da própria janela e clique em <strong>«Autorizar»</strong>. A autorização vale para até 20 documentos, por até 1 hora; depois disso, a janela aparece de novo. Só autorize se você acabou de pedir um download no JAPRO; se a janela aparecer sem esse pedido, clique em «Recusar». Recusando, o documento sai sem a assinatura do emissor.</p>
