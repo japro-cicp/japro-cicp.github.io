@@ -1,14 +1,14 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>JAPRO · cofre da chave do emissor</title>
 <style>
 html,body{margin:0;background:#fff;color:#141b33;font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
-#cx{display:none;box-sizing:border-box;min-height:100vh;padding:14px 18px;border-top:5px solid #1d3a8a}
+#cx{display:none;box-sizing:border-box;min-height:100vh;padding:14px 18px;border:0;border-top:5px solid #1d3a8a}
 #cx.on{display:block}#cx.perigo{border-top-color:#b3261e}
 h1{font-size:17px;margin:0 0 8px}p{margin:0 0 8px}code{font:600 14px ui-monospace,Consolas,monospace;background:#eef1f8;padding:1px 5px;border-radius:4px;white-space:nowrap}
 .cod{font:700 30px/1.1 ui-monospace,Consolas,monospace;letter-spacing:.35em;background:#eef1f8;border-radius:8px;padding:8px 6px 8px 14px;display:inline-block;margin:2px 0 8px;user-select:none}
 label{display:block;font-weight:600;margin:4px 0}input{font:700 22px ui-monospace,Consolas,monospace;letter-spacing:.3em;width:7.5em;padding:6px 8px;border:2px solid #9aa6c8;border-radius:7px}
 input:focus{outline:3px solid #6b8cff;outline-offset:1px}
 .codf{font-size:15px;margin:2px 0 8px}.codf b{text-transform:uppercase}.codf .cod{margin:4px 0 0 4px;vertical-align:middle}
-.av{font-size:13px;color:#5b6582}.al{position:fixed;left:8px;right:8px;bottom:8px;margin:0;font-size:13px;color:#8a1c14;background:#fdecea;border-radius:6px;padding:6px 8px;display:none}
+.av{font-size:13px;color:#5b6582}.al{margin:12px 0 0;font-size:13px;color:#8a1c14;background:#fdecea;border-radius:6px;padding:6px 8px;display:none}
 .bt{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
 button{font:600 15px system-ui,sans-serif;padding:9px 16px;border-radius:7px;border:1px solid #1d3a8a;background:#fff;color:#1d3a8a;cursor:pointer;min-width:120px}
 button.pri{background:#1d3a8a;color:#fff}#cx.perigo button.pri{background:#b3261e;border-color:#b3261e}
@@ -38,6 +38,8 @@ const CHAVES_LIVRES=/^(?:ls:japro\.registro|ls:japro\.registro\.form|ldr:ultima)
 /* (reauditoria R1) EXIGE_IOV2: onde o navegador informa a visibilidade real (IntersectionObserver v2), o código só é aceito com o quadro
    visível sem nada por cima por VISIVEL_MS contínuos (o campo só se arma assim) e de novo no envio. PLANO B (se, no Gemini real, o cofre
    legítimo aparecer como encoberto por engano): publicar este arquivo com EXIGE_IOV2=false (volta a valer só o código, como no Safari).
+   (28/12/2026) Extensões do Chrome (gerenciador de senhas, assistentes) põem camadas invisíveis por cima da página, e o navegador as conta como
+   cobertura. Por isso digitar nunca é bloqueado; a visibilidade continua exigida para «Autorizar», e o botão se libera sozinho quando a janela fica à vista.
    RECUSAS_MAX/BLOQ_MS: depois de 2 janelas recusadas neste quadro, «autorizar» fica bloqueado por 10 minutos. */
 const EXIGE_IOV2=true,VISIVEL_MS=500,RECUSAS_MAX=2,BLOQ_MS=10*60e3;
 const AUT_MAX=20,AUT_MS=3600e3,FORM_MS=2*3600e3,TENTATIVAS=3,B32="0123456789ABCDEFGHJKMNPQRSTVWXYZ";
@@ -100,28 +102,29 @@ function sorteia(){const u=new Uint16Array(1);crypto.getRandomValues(u);return S
 function mostra(o){return new Promise(res=>{cx.className="on"+(o.perigo?" perigo":"");const cod=sorteia();let tent=0;
   /* o código fica DENTRO da frase da finalidade: recortar o código leva junto o «para quê» */
   cx.innerHTML=`<h1 id="cxT">${esc(o.titulo)}</h1>${o.html}<p class="codf" id="cxCodF">Para <b>${esc(o.fim)}</b>, digite <span class="cod" aria-label="${cod.split("").join(" ")}">${cod}</span></p>
-    <label for="cxIn">${esc(o.pede)}</label><input id="cxIn" inputmode="numeric" autocomplete="off" maxlength="4" pattern="[0-9]*" aria-describedby="cxMsg">
-    <p class="al" id="cxEnc">Atenção: o navegador indica que esta janela pode estar encoberta por outro conteúdo. Só continue se você vê esta janela inteira.</p>
+    <label for="cxIn">${esc(o.pede)}</label><input id="cxIn" type="text" name="japro-algarismos" inputmode="numeric" autocomplete="off" data-1p-ignore data-lpignore="true" data-bwignore="true" data-form-type="other" maxlength="4" pattern="[0-9]*" aria-describedby="cxMsg">
     <p class="av" id="cxMsg" aria-live="polite">O botão «${esc(o.sim)}» fica ativo depois que os 4 algarismos forem digitados.</p>
-    <div class="bt"><button type="button" class="pri" id="cxSim" disabled>${esc(o.sim)}</button><button type="button" id="cxNao">${esc(o.nao)}</button></div>`;
+    <div class="bt"><button type="button" class="pri" id="cxSim" disabled>${esc(o.sim)}</button><button type="button" id="cxNao">${esc(o.nao)}</button></div>
+    <p class="al" id="cxEnc">O navegador informa que há algo por cima desta janela. Se você a vê inteira, é provável que seja uma extensão do Chrome. Feche menus e avisos abertos ou desative a extensão nesta página. Se não resolver, clique em <b>Recusar</b>: o JAPRO oferece baixar sem a assinatura.</p>`;
   const inp=document.getElementById("cxIn"),sim=document.getElementById("cxSim"),nao=document.getElementById("cxNao"),msg=document.getElementById("cxMsg");let fim=false;
-  const sai=v=>{if(fim)return;fim=true;cx.className="";cx.innerHTML="";removeEventListener("keydown",kd);try{io&&io.disconnect()}catch(e){}res(v)};
+  const sai=v=>{if(fim)return;fim=true;clearTimeout(tmE);cx.className="";cx.innerHTML="";removeEventListener("keydown",kd);try{io&&io.disconnect()}catch(e){}res(v)};
   const kd=e=>{if(e.key==="Escape")sai(false)};addEventListener("keydown",kd);
   /* visibilidade confirmada pelo navegador (IOv2): sem ela, o campo não se arma e o envio é recusado */
-  const temIO2=EXIGE_IOV2&&typeof IntersectionObserverEntry!=="undefined"&&"isVisible" in IntersectionObserverEntry.prototype;let visDesde=null,tmV=null;
+  const temIO2=EXIGE_IOV2&&typeof IntersectionObserverEntry!=="undefined"&&"isVisible" in IntersectionObserverEntry.prototype;let visDesde=null,tmV=null,tmE=null;
   const visivelOk=()=>!temIO2||(visDesde!==null&&performance.now()-visDesde>=VISIVEL_MS);
-  const arma=()=>{inp.disabled=!visivelOk();sim.disabled=inp.disabled||inp.value.length!==4;if(temIO2&&inp.disabled)msg.textContent="Aguarde: o campo é liberado quando esta janela estiver inteiramente visível, sem nada por cima.";
-    else if(inp.value.length!==4)msg.textContent=`O botão «${o.sim}» fica ativo depois que os 4 algarismos forem digitados.`};
-  if(temIO2){inp.disabled=true;arma()}
+  const arma=()=>{const cheio=inp.value.length===4,vis=visivelOk();sim.disabled=!cheio||!vis;if(cheio&&!vis)msg.textContent=`Código digitado. O botão «${o.sim}» fica ativo quando não houver nada por cima desta janela.`;else if(cheio)msg.textContent=`Clique em «${o.sim}».`;
+    else msg.textContent=`O botão «${o.sim}» fica ativo depois que os 4 algarismos forem digitados.`};
+  arma();
   inp.oninput=()=>{inp.value=inp.value.replace(/\D/g,"").slice(0,4);arma()};
-  const confirma=()=>{if(sim.disabled)return;if(!visivelOk()){arma();return}if(inp.value===cod){sai(true);return}tent++;
-    if(tent>=TENTATIVAS){sai(false);return}msg.textContent=`Código diferente do mostrado acima. Confira e digite de novo (${TENTATIVAS-tent} ${TENTATIVAS-tent===1?"tentativa restante":"tentativas restantes"}).`;inp.value="";sim.disabled=true;inp.focus()};
+  const confirma=()=>{if(!visivelOk()){arma();return}if(sim.disabled)return;if(inp.value===cod){sai(true);return}tent++;
+    if(tent>=TENTATIVAS){sai(false);return}msg.textContent=`Código diferente do mostrado acima. Confira e digite de novo (${TENTATIVAS-tent} ${TENTATIVAS-tent===1?"tentativa restante":"tentativas restantes"}).`;inp.value="";sim.disabled=true;inp.focus({preventScroll:true})};
   sim.onclick=confirma;inp.onkeydown=e=>{if(e.key==="Enter")confirma()};nao.onclick=()=>sai(false);
   // camada extra, onde o navegador oferece: aviso quando a janela está encoberta (a proteção é o código, que só se lê aqui)
   let io=null;try{io=new IntersectionObserver(E=>{const e=E[E.length-1];if(!e||fim)return;const enc=document.getElementById("cxEnc");
-      if(e.isVisible===true){if(visDesde===null){visDesde=performance.now();clearTimeout(tmV);tmV=setTimeout(()=>{if(!fim)arma()},VISIVEL_MS+20)}if(enc)enc.style.display="none"}
-      else if(e.isVisible===false){visDesde=null;clearTimeout(tmV);if(enc)enc.style.display="block";arma()}},{trackVisibility:true,delay:100});io.observe(cx)}catch(e){io=null}
-  setTimeout(()=>{try{inp.focus()}catch(e){}},50)})}
+      if(e.isVisible===true){if(visDesde===null){visDesde=performance.now();clearTimeout(tmV);tmV=setTimeout(()=>{if(!fim)arma()},VISIVEL_MS+20)}clearTimeout(tmE);tmE=null;if(enc)enc.style.display="none"}
+      else if(e.isVisible===false){visDesde=null;clearTimeout(tmV);if(!tmE)tmE=setTimeout(()=>{const x=document.getElementById("cxEnc");if(x&&!fim&&visDesde===null)x.style.display="block"},4000);arma()}},{trackVisibility:true,delay:100});io.observe(cx)}catch(e){io=null}
+  /* não pôr o cursor no campo ao abrir: no Gemini, o foco dado enquanto o quadro ainda muda de lugar tira o sistema inteiro da tela (28/12/2026).
+     Quem clica no campo recebe o foco normalmente. */})}
 let pedido=null;
 async function autoriza(){if(Date.now()<AUT.ate&&AUT.n<AUT_MAX)return true;if(pedido)return pedido;if(Date.now()<REC.ate)return false; /* pedidos recusados demais neste quadro */
   pedido=(async()=>{const k=await info();if(!k)return false;
